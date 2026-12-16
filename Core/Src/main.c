@@ -154,9 +154,10 @@ int main(void)
 //        if (fr != FR_OK) Error_Handler();
 //    }
 
-    player_init(&hsai_BlockA1);
-    player_play();
-//    audio_play("/MUSIC/The Eagles - Hotel California.wav", &hi2s3);
+//    player_init(&hsai_BlockA1);
+//    player_play();
+//    sd_read_test("MUSIC/The Eagles - Hotel California.wav");
+    audio_play("/MUSIC/The Eagles - Hotel California.wav", &hsai_BlockA1);
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -454,7 +455,7 @@ static void MX_SPI2_Init(void)
   hspi2.Init.MasterSSIdleness = SPI_MASTER_SS_IDLENESS_00CYCLE;
   hspi2.Init.MasterInterDataIdleness = SPI_MASTER_INTERDATA_IDLENESS_00CYCLE;
   hspi2.Init.MasterReceiverAutoSusp = SPI_MASTER_RX_AUTOSUSP_DISABLE;
-  hspi2.Init.MasterKeepIOState = SPI_MASTER_KEEP_IO_STATE_DISABLE;
+  hspi2.Init.MasterKeepIOState = SPI_MASTER_KEEP_IO_STATE_ENABLE;
   hspi2.Init.IOSwap = SPI_IO_SWAP_DISABLE;
   hspi2.Init.ReadyMasterManagement = SPI_RDY_MASTER_MANAGEMENT_INTERNALLY;
   hspi2.Init.ReadyPolarity = SPI_RDY_POLARITY_HIGH;

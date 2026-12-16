@@ -1,14 +1,14 @@
 #include <string.h>
 #include "ff.h"
 #include "diskio.h"
-#include "main.h"
+#include "stm32u5xx_hal.h"
 
 extern SPI_HandleTypeDef hspi2;
 #define SD_SPI      (&hspi2)
 #define CS_PORT     GPIOB
 #define CS_PIN      GPIO_PIN_12
 #define PRESC_SLOW  SPI_BAUDRATEPRESCALER_256
-#define PRESC_FAST  SPI_BAUDRATEPRESCALER_8
+#define PRESC_FAST  SPI_BAUDRATEPRESCALER_4
 
 #define CMD0   0
 #define CMD8   8
