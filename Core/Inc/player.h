@@ -8,7 +8,7 @@
 #ifndef INC_PLAYER_H_
 #define INC_PLAYER_H_
 
-#include "stm32f4xx_hal.h"
+#include "stm32u5xx_hal.h"
 
 typedef enum
 {
@@ -29,7 +29,7 @@ typedef enum
     PLAYER_MODE_FOLDER_GENRE
 } player_mode_t;
 
-void player_init(I2S_HandleTypeDef* i2s_handle);
+void player_init(SAI_HandleTypeDef* sai_handle);
 void player_play(void);
 void player_pause(void);
 void player_stop(void);

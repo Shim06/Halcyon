@@ -9,7 +9,6 @@
 #include <stdio.h>
 #include "wav.h"
 
-extern SD_HandleTypeDef hsd;
 extern DMA_HandleTypeDef hdma_sdio;
 
 #define AUDIO_HALF_BUF_SIZE (8192 * 2)
@@ -18,7 +17,7 @@ static uint16_t audio_buf[AUDIO_BUF_SIZE] __attribute__((aligned(32)));
 
 static FIL fil;
 static wav_header_t header;
-static I2S_HandleTypeDef* audio_hi2s = NULL;
+static SAI_HandleTypeDef* audio_hsai = NULL;
 
 static uint8_t audio_active = 0;
 static uint8_t audio_paused = 0;
@@ -34,13 +33,13 @@ static volatile uint8_t playback_error = 0;
 static void refill_buffer(uint16_t* buffer);
 static void apply_volume(uint16_t* buffer, UINT sample_count);
 
-FRESULT audio_play(const char* path, I2S_HandleTypeDef* hi2s)
+FRESULT audio_play(const char* path, SAI_HandleTypeDef* hsai)
 {
     FRESULT fr;
     HAL_StatusTypeDef status;
 
     if (audio_active) audio_stop();
-    audio_hi2s = hi2s;
+    audio_hsai = hsai;
     refill_half = 0;
     refill_full = 0;
     playback_finished = 0;
@@ -77,10 +76,10 @@ FRESULT audio_play(const char* path, I2S_HandleTypeDef* hi2s)
     refill_buffer(&audio_buf[0]);
     refill_buffer(&audio_buf[AUDIO_HALF_BUF_SIZE]);
 
-    status = HAL_I2S_Transmit_DMA(hi2s, audio_buf, AUDIO_BUF_SIZE);
+    status = HAL_SAI_Transmit_DMA(hsai, (uint8_t*)audio_buf, AUDIO_BUF_SIZE);
     if (status != HAL_OK)
     {
-        printf("HAL_I2S_Transmit_DMA failed: %d\r\n", status);
+        printf("HAL_SAI_Transmit_DMA failed: %d\r\n", status);
         f_close(&fil);
         return FR_INT_ERR;
     }
@@ -95,7 +94,7 @@ FRESULT audio_pause(void)
 {
     if (!audio_active) return FR_INVALID_OBJECT;
     if (audio_paused) return FR_OK;
-    if (HAL_I2S_DMAPause(audio_hi2s) != HAL_OK) return FR_INT_ERR;
+    if (HAL_SAI_DMAPause(audio_hsai) != HAL_OK) return FR_INT_ERR;
     audio_paused = 1;
 
     return FR_OK;
@@ -105,7 +104,7 @@ FRESULT audio_resume(void)
 {
     if (!audio_active) return FR_INVALID_OBJECT;
     if (!audio_paused) return FR_OK;
-    if (HAL_I2S_DMAResume(audio_hi2s) != HAL_OK) return FR_INT_ERR;
+    if (HAL_SAI_DMAResume(audio_hsai) != HAL_OK) return FR_INT_ERR;
     audio_paused = 0;
 
     return FR_OK;
@@ -115,7 +114,7 @@ FRESULT audio_stop(void)
 {
     FRESULT fr;
     if (!audio_active) return FR_OK;
-    if (HAL_I2S_DMAStop(audio_hi2s) != HAL_OK) return FR_INT_ERR;
+    if (HAL_SAI_DMAStop(audio_hsai) != HAL_OK) return FR_INT_ERR;
     fr = f_close(&fil);
     audio_active = 0;
     audio_paused = 0;
@@ -141,7 +140,7 @@ void audio_process()
     {
         if (refill_half && refill_full)
         {
-            HAL_I2S_DMAStop(audio_hi2s);
+            HAL_SAI_DMAStop(audio_hsai);
             f_close(&fil);
             playback_finished = 1;
         }
@@ -270,12 +269,12 @@ FRESULT WAV_parse_header(FIL* fil, wav_header_t* header)
     return FR_OK;
 }
 
-void HAL_I2S_TxHalfCpltCallback(I2S_HandleTypeDef* hi2s)
+void HAL_SAI_TxHalfCpltCallback(SAI_HandleTypeDef* hsai)
 {
     refill_half = 1;
 }
 
-void HAL_I2S_TxCpltCallback(I2S_HandleTypeDef* hi2s)
+void HAL_SAI_TxCpltCallback(SAI_HandleTypeDef* hsai)
 {
     refill_full = 1;
 }

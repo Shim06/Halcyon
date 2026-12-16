@@ -20,7 +20,7 @@ static uint32_t track_count = 0;
 
 static player_mode_t mode = PLAYER_MODE_GLOBAL_FILE;
 static player_state_t state = PLAYER_STATE_STOPPED;
-static I2S_HandleTypeDef* hi2s;
+static SAI_HandleTypeDef* hsai;
 
 static index_cursor_t cursor;
 static uint8_t cursor_valid = 0;
@@ -168,15 +168,15 @@ static void load_and_play(uint32_t new_track_index)
     fr = index_read(&cursor, new_track_index, &track_entry);
     if (fr != FR_OK) return;
 
-    audio_play(track_entry.filepath, hi2s);
+    audio_play(track_entry.filepath, hsai);
 
     track_index = new_track_index;
     state = PLAYER_STATE_PLAYING;
 }
 
-void player_init(I2S_HandleTypeDef* i2s_handle)
+void player_init(SAI_HandleTypeDef* sai_handle)
 {
-    hi2s = i2s_handle;
+    hsai = sai_handle;
     set_group(PLAYER_MODE_GLOBAL_FILE, UINT32_MAX, 0);
     state = PLAYER_STATE_STOPPED;
 }

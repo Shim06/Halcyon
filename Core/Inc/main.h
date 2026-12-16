@@ -27,7 +27,7 @@ extern "C" {
 #endif
 
 /* Includes ------------------------------------------------------------------*/
-#include "stm32f4xx_hal.h"
+#include "stm32u5xx_hal.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -57,6 +57,26 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define LED_Pin GPIO_PIN_13
+#define LED_GPIO_Port GPIOC
+#define VBAT_SENSE_Pin GPIO_PIN_2
+#define VBAT_SENSE_GPIO_Port GPIOA
+#define DAC_RST_Pin GPIO_PIN_10
+#define DAC_RST_GPIO_Port GPIOB
+#define SD_CS_Pin GPIO_PIN_12
+#define SD_CS_GPIO_Port GPIOB
+#define SD_SCK_Pin GPIO_PIN_13
+#define SD_SCK_GPIO_Port GPIOB
+#define SD_MISO_Pin GPIO_PIN_14
+#define SD_MISO_GPIO_Port GPIOB
+#define SD_MOSI_Pin GPIO_PIN_15
+#define SD_MOSI_GPIO_Port GPIOB
+#define I2S_BCK_Pin GPIO_PIN_8
+#define I2S_BCK_GPIO_Port GPIOA
+#define I2S_LRCK_Pin GPIO_PIN_9
+#define I2S_LRCK_GPIO_Port GPIOA
+#define I2S_DOUT_Pin GPIO_PIN_10
+#define I2S_DOUT_GPIO_Port GPIOA
 
 /* USER CODE BEGIN Private defines */
 

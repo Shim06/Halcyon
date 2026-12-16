@@ -9,6 +9,7 @@
 #define SRC_WAV_H_
 
 #include "fatfs.h"
+#include "stm32u5xx_hal.h"
 
 typedef struct
 {
@@ -21,7 +22,7 @@ typedef struct
 } wav_header_t;
 
 FRESULT WAV_parse_header(FIL* fil, wav_header_t* header);
-FRESULT audio_play(const char* path, I2S_HandleTypeDef* hi2s);
+FRESULT audio_play(const char* path, SAI_HandleTypeDef* hsai);
 FRESULT audio_pause(void);
 FRESULT audio_resume(void);
 FRESULT audio_stop(void);
