@@ -34,6 +34,36 @@ static BYTE CardType;
 /* All 0xFF. Used as the dummy transmit data whenever we only want to clock bytes in. */
 static BYTE ffbuf[512];
 
+static volatile uint8_t dma_state; /* 0 busy, 1 done, 2 error */
+
+void HAL_SPI_TxRxCpltCallback(SPI_HandleTypeDef *h)
+{
+    if (h == SD_SPI) dma_state = 1;
+}
+void HAL_SPI_TxCpltCallback(SPI_HandleTypeDef *h)
+{
+    if (h == SD_SPI) dma_state = 1;
+}
+void HAL_SPI_ErrorCallback(SPI_HandleTypeDef *h)
+{
+    if (h == SD_SPI) dma_state = 2;
+}
+
+static int dma_wait(void)
+{
+    uint32_t t = HAL_GetTick();
+    while (dma_state == 0)
+    {
+        if (HAL_GetTick() - t > 100)
+        {
+            HAL_SPI_Abort(SD_SPI);
+            return 0;
+        }
+        __WFI();
+    }
+    return dma_state == 1;
+}
+
 static int wait_ready(uint32_t timeout_ms)
 {
     uint32_t start = HAL_GetTick();
@@ -79,9 +109,16 @@ static int receive_block(BYTE *buff, UINT len)
         HAL_SPI_TransmitReceive(SD_SPI, ffbuf, &token, 1, 100);
     }
     while (token == 0xFF && HAL_GetTick() - start < 200);
-
     if (token != 0xFE) return 0;
-    if (HAL_SPI_TransmitReceive(SD_SPI, ffbuf, buff, len, 1000) != HAL_OK)
+
+    if (len >= 512) /* data blocks use DMA; the 16-byte CSD stays polled */
+    {
+        dma_state = 0;
+        if (HAL_SPI_TransmitReceive_DMA(SD_SPI, ffbuf, buff, len) != HAL_OK)
+            return 0;
+        if (!dma_wait()) return 0;
+    }
+    else if (HAL_SPI_TransmitReceive(SD_SPI, ffbuf, buff, len, 1000) != HAL_OK)
         return 0;
 
     HAL_SPI_Transmit(SD_SPI, ffbuf, 2, 100); /* discard CRC */
@@ -97,8 +134,9 @@ static int transmit_block(const BYTE *buff, BYTE token)
 
     if (token != 0xFD)
     { /* 0xFD = stop token, no data */
-        if (HAL_SPI_Transmit(SD_SPI, (BYTE*) buff, 512, 1000) != HAL_OK)
-            return 0;
+        dma_state = 0;
+        if (HAL_SPI_Transmit_DMA(SD_SPI, (BYTE*) buff, 512) != HAL_OK) return 0;
+        if (!dma_wait()) return 0;
 
         HAL_SPI_Transmit(SD_SPI, ffbuf, 2, 100); /* dummy CRC */
 
@@ -106,9 +144,7 @@ static int transmit_block(const BYTE *buff, BYTE token)
         if (HAL_SPI_TransmitReceive(SD_SPI, ffbuf, &response, 1, 100) != HAL_OK)
             return 0;
         if ((response & 0x1F) != 0x05) return 0;
-
     }
-
     return 1;
 }
 
