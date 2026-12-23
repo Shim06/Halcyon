@@ -10774,6 +10774,633 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "easyeda2kicad:ESDA6V1BC6"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ESDA6V1BC6"
+				(at 7.62 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "easyeda2kicad:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/TVS_STMicroelectronics-ESDA6V1BC6_C495220.html"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ST(意法半导体)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ESDA6V1BC6"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C495220"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TVS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ESDA6V1BC6_0_0"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ESDA6V1BC6_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.715 2.54) (xy -4.445 2.54) (xy -4.445 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.715 -1.016) (xy -5.715 -1.27) (xy -4.445 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -4.445 1.27) (xy -5.715 1.27) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -1.27) (xy -5.715 0) (xy -4.445 0) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 2.54) (xy -1.905 2.54) (xy -1.905 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -1.016) (xy -3.175 -1.27) (xy -1.905 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -1.905 1.27) (xy -3.175 1.27) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy -3.175 0) (xy -1.905 0) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 2.54) (xy 3.175 2.54) (xy 3.175 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -1.016) (xy 1.905 -1.27) (xy 3.175 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 3.175 1.27) (xy 1.905 1.27) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 2.54) (xy 5.715 2.54) (xy 5.715 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -1.016) (xy 4.445 -1.27) (xy 5.715 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.715 1.27) (xy 4.445 1.27) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -1.27) (xy 4.445 0) (xy 5.715 0) (xy 5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ESDA6V1BC6_1_1"
+				(pin passive line
+					(at -5.08 7.62 270)
+					(length 2.54)
+					(name "TVS1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 7.62 270)
+					(length 2.54)
+					(name "TVS2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 7.62 270)
+					(length 2.54)
+					(name "TVS3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 270)
+					(length 2.54)
+					(name "TVS4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+1V8"
 			(power global)
 			(pin_numbers
@@ -12366,6 +12993,12 @@
 		(uuid "b86c6af3-ccc7-4d72-8c65-3e79399365d9")
 	)
 	(junction
+		(at 256.54 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9526751-d1d9-47b3-83aa-046a259fe508")
+	)
+	(junction
 		(at 347.98 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12432,12 +13065,6 @@
 		(uuid "d79e22b3-2dd1-4078-9d68-342a3a8557fe")
 	)
 	(junction
-		(at 259.08 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "da273b6c-ddd6-4c5a-84f1-48d5e46b0138")
-	)
-	(junction
 		(at 241.3 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12454,12 +13081,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e4b8f7f3-02c1-4a65-b791-30c946f295ca")
-	)
-	(junction
-		(at 256.54 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e589a805-2bec-4fe4-9939-50ccb3f283d5")
 	)
 	(junction
 		(at 294.64 38.1)
@@ -12646,6 +13267,10 @@
 		(uuid "c6ae08cf-4382-4be5-8fcd-15d313e1d646")
 	)
 	(no_connect
+		(at 256.54 182.88)
+		(uuid "ca8e508e-dcd4-473c-8958-435762d47b5a")
+	)
+	(no_connect
 		(at 327.66 76.2)
 		(uuid "d1920608-6b5f-4330-8a31-63d8987fdef7")
 	)
@@ -12706,16 +13331,6 @@
 			(type default)
 		)
 		(uuid "00cf9779-6ce0-44f8-8937-5000505e6ebf")
-	)
-	(wire
-		(pts
-			(xy 256.54 175.26) (xy 256.54 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01b97d06-e681-45c3-aaaa-bd3135a8a6fe")
 	)
 	(wire
 		(pts
@@ -14039,16 +14654,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 172.72) (xy 259.08 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "567caf5e-09de-45ce-99f3-2bf089e39348")
-	)
-	(wire
-		(pts
 			(xy 134.62 33.02) (xy 139.7 33.02)
 		)
 		(stroke
@@ -14616,6 +15221,16 @@
 			(type default)
 		)
 		(uuid "75f72013-455c-438d-a138-d7c671e45658")
+	)
+	(wire
+		(pts
+			(xy 251.46 193.04) (xy 256.54 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76392517-710e-4e28-afc3-e9d76b611f96")
 	)
 	(wire
 		(pts
@@ -15609,6 +16224,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 190.5) (xy 256.54 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab300735-b795-4e2c-b761-3d230f42528d")
+	)
+	(wire
+		(pts
 			(xy 76.2 33.02) (xy 93.98 33.02)
 		)
 		(stroke
@@ -15706,6 +16331,16 @@
 			(type default)
 		)
 		(uuid "afb63535-00e4-4578-86e7-089fc3f03587")
+	)
+	(wire
+		(pts
+			(xy 256.54 175.26) (xy 256.54 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0de1bd6-7190-4000-a37b-73f9d0560353")
 	)
 	(wire
 		(pts
@@ -15889,7 +16524,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 154.94) (xy 259.08 154.94)
+			(xy 261.62 154.94) (xy 256.54 154.94)
 		)
 		(stroke
 			(width 0)
@@ -16239,7 +16874,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 154.94) (xy 259.08 172.72)
+			(xy 256.54 154.94) (xy 256.54 172.72)
 		)
 		(stroke
 			(width 0)
@@ -16259,7 +16894,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 172.72) (xy 256.54 172.72)
+			(xy 256.54 172.72) (xy 261.62 172.72)
 		)
 		(stroke
 			(width 0)
@@ -16556,6 +17191,16 @@
 			(type default)
 		)
 		(uuid "db8abcaa-8b31-4136-a18b-7085bbc53cb3")
+	)
+	(wire
+		(pts
+			(xy 251.46 185.42) (xy 256.54 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd457a8f-ac3f-47d8-b4b2-bceb9ab29b9d")
 	)
 	(wire
 		(pts
@@ -17687,6 +18332,16 @@
 		)
 		(uuid "58deac74-bff5-4c62-ba1a-939920146082")
 	)
+	(label "HP_R"
+		(at 251.46 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5bb49fd9-e754-459b-98ee-d42e693785b7")
+	)
 	(label "DAC_EN"
 		(at 373.38 119.38 180)
 		(effects
@@ -17796,6 +18451,16 @@
 			(justify left bottom)
 		)
 		(uuid "74de45ba-ab42-4dd8-a873-b1ef4c8c6bfd")
+	)
+	(label "HP_D"
+		(at 251.46 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75b93ec8-9b43-4a63-aa3f-fcf5a153e43d")
 	)
 	(label "BOOT0"
 		(at 317.5 60.96 0)
@@ -17987,6 +18652,16 @@
 		)
 		(uuid "a9762569-021e-4018-ad06-ee40fac6ead8")
 	)
+	(label "HP_D"
+		(at 259.08 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa3a1caf-9de9-4e4f-a5df-e34753be9413")
+	)
 	(label "SD_D0"
 		(at 317.5 91.44 0)
 		(effects
@@ -18137,6 +18812,16 @@
 		)
 		(uuid "d8623aa5-ebc9-4f69-8372-114dc3118665")
 	)
+	(label "HP_L"
+		(at 251.46 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8eb6167-2501-4f24-8ec9-f62a48dab19e")
+	)
 	(label "BTN_NEXT"
 		(at 317.5 73.66 0)
 		(effects
@@ -18166,6 +18851,26 @@
 			(justify left bottom)
 		)
 		(uuid "e9ab004a-0b5b-4ac1-b2a3-2009d80aeede")
+	)
+	(label "HP_L"
+		(at 259.08 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "edc19266-5a5b-4f9d-aac5-dadd44a1c74e")
+	)
+	(label "HP_R"
+		(at 259.08 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f128fe71-8d3b-421b-adb7-bbca81fb7f8f")
 	)
 	(label "D-"
 		(at 33.02 83.82 0)
@@ -18988,7 +19693,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "06f7fda9-1b0b-45a0-8506-6fdc1cb09032")
 		(property "Reference" "#PWR0112"
 			(at 256.54 184.15 0)
@@ -19002,7 +19706,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 256.54 182.88 0)
+			(at 259.08 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27511,6 +28215,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 271.78 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7469d72c-15bb-4f7a-b334-fd2f92a938e6")
+		(property "Reference" "#PWR0113"
+			(at 271.78 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 274.32 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 271.78 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d38ddf5b-03a9-46a0-967a-5415c021a636")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Halcyon:SX3B22.5792F0810F30")
 		(at 184.15 111.76 270)
 		(unit 1)
@@ -35854,6 +36635,130 @@
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
 					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:ESDA6V1BC6")
+		(at 264.16 187.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df7f3c1a-af18-4af6-9278-306f4c9fe729")
+		(property "Reference" "D2"
+			(at 271.78 180.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESDA6V1BC6"
+			(at 276.86 182.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+			(at 279.4 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/TVS_STMicroelectronics-ESDA6V1BC6_C495220.html"
+			(at 281.94 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ST(意法半导体)"
+			(at 284.48 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESDA6V1BC6"
+			(at 287.02 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C495220"
+			(at 289.56 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "d71c58a5-727d-4a99-ace8-0ba4d62ff38b")
+		)
+		(pin "4"
+			(uuid "06305366-ffae-4d00-b952-16dc20a87285")
+		)
+		(pin "2"
+			(uuid "cfd1a8a1-dac5-40f6-8970-3ded3031f09e")
+		)
+		(pin "1"
+			(uuid "88c11c75-b6d9-4d7c-919f-82cb9714fefe")
+		)
+		(pin "6"
+			(uuid "1daf3ff6-a68d-4b96-9466-3b6a6ceecee3")
+		)
+		(pin "5"
+			(uuid "ccaca116-7b10-46d3-9704-1be4a58d3bd7")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "D2")
 					(unit 1)
 				)
 			)
