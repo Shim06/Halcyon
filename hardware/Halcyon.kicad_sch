@@ -497,7 +497,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:AF0603FR-07249KL"
+		(symbol "Halcyon:AF0603FR-07249KL"
 			(pin_numbers
 				(hide yes)
 			)
@@ -645,7 +645,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:BQ24232RGTR"
+		(symbol "Halcyon:BQ24232RGTR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -671,7 +671,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:VQFN-16_L3.0-W3.0-P0.50-TL-EP"
+			(property "Footprint" "Halcyon:VQFN-16_L3.0-W3.0-P0.50-TL-EP"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1070,7 +1070,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:C1608X5R0J156MT000E"
+		(symbol "Halcyon:C1608X5R0J156MT000E"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1242,7 +1242,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CL10A226MP8NUNE"
+		(symbol "Halcyon:CL10A226MP8NUNE"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1414,7 +1414,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CL10A475KO8NNNC"
+		(symbol "Halcyon:CL10A475KO8NNNC"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1589,7 +1589,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CL10B104KB8NNNC"
+		(symbol "Halcyon:CL10B104KB8NNNC"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1761,7 +1761,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CL10B105KA8NNNC"
+		(symbol "Halcyon:CL10B105KA8NNNC"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1933,7 +1933,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CL10C150JB8NNNC"
+		(symbol "Halcyon:CL10C150JB8NNNC"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2105,7 +2105,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CL21B106KPQNNNE"
+		(symbol "Halcyon:CL21B106KPQNNNE"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2279,7 +2279,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CL21B225KOFNNNE"
+		(symbol "Halcyon:CL21B225KOFNNNE"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2451,7 +2451,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CS43131-CNZR"
+		(symbol "Halcyon:CS43131-CNZR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2477,7 +2477,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:TQFN-40_L5.0-W5.0-P0.40-TL-EP3.5"
+			(property "Footprint" "Halcyon:TQFN-40_L5.0-W5.0-P0.40-TL-EP3.5"
 				(at 0 -66.04 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3307,7 +3307,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:FRC0603F1004TS"
+		(symbol "Halcyon:FRC0603F1004TS"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3466,7 +3466,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:FRC0603F3481TS"
+		(symbol "Halcyon:FRC0603F3481TS"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3614,7 +3614,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:FRC0603F5101TS"
+		(symbol "Halcyon:FRC0603F5101TS"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3773,7 +3773,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:GR0603F178KT5G00"
+		(symbol "Halcyon:GR0603F178KT5G00"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3888,7 +3888,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:HX-2X4X3.5CA-2.5N"
+		(symbol "Halcyon:HX-2X4X3.5CA-2.5N"
 			(pin_names
 				(hide yes)
 			)
@@ -3917,7 +3917,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:SW-SMD_HX-2X4X3.5CA-2.5N"
+			(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4095,7 +4095,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:HX-PH2.0-2AWB"
+		(symbol "Halcyon:HX-PH2.0-2AWB"
 			(pin_names
 				(hide yes)
 			)
@@ -4124,7 +4124,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:CONN-SMD_2P-P2.00_HX-PH2.0-2AWB"
+			(property "Footprint" "Halcyon:CONN-SMD_2P-P2.00_HX-PH2.0-2AWB"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4328,7 +4328,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:MPZ1608S221ATA00"
+		(symbol "Halcyon:MPZ1608S221ATA00"
 			(pin_numbers
 				(hide yes)
 			)
@@ -4360,7 +4360,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:L0603"
+			(property "Footprint" "Halcyon:L0603"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4515,7 +4515,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:PJ-3938PJ"
+		(symbol "Halcyon:PJ-3938PJ"
 			(pin_numbers
 				(hide yes)
 			)
@@ -4544,7 +4544,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:PJ-3938PJ"
+			(property "Footprint" "Halcyon:PJ-3938PJ"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4878,7 +4878,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:RC0603FR-07100KL"
+		(symbol "Halcyon:RC0603FR-07100KL"
 			(pin_numbers
 				(hide yes)
 			)
@@ -5037,7 +5037,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:RC0603FR-0710KL"
+		(symbol "Halcyon:RC0603FR-0710KL"
 			(pin_numbers
 				(hide yes)
 			)
@@ -5196,7 +5196,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:SN74LVC1T45DBVR"
+		(symbol "Halcyon:SN74LVC1T45DBVR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5222,7 +5222,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+			(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5422,7 +5422,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:STM32U575RGT6"
+		(symbol "Halcyon:STM32U575RGT6"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5448,7 +5448,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:LQFP-64_L10.0-W10.0-P0.50-LS12.0-BL"
+			(property "Footprint" "Halcyon:LQFP-64_L10.0-W10.0-P0.50-LS12.0-BL"
 				(at 0.508 -56.896 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7208,7 +7208,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:SX3B22.5792F0810F30"
+		(symbol "Halcyon:SX3B22.5792F0810F30"
 			(pin_names
 				(hide yes)
 			)
@@ -7408,7 +7408,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TCC0805X5R336M100FT"
+		(symbol "Halcyon:TCC0805X5R336M100FT"
 			(pin_numbers
 				(hide yes)
 			)
@@ -7569,7 +7569,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TFPUSH"
+		(symbol "Halcyon:TFPUSH"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7595,7 +7595,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:TF-SMD_TF-PUSH"
+			(property "Footprint" "Halcyon:TF-SMD_TF-PUSH"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7935,7 +7935,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TPS62A0569DRLR"
+		(symbol "Halcyon:TPS62A0569DRLR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7961,7 +7961,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:SOT-563_L1.6-W1.2-P0.50-LS1.6-BL"
+			(property "Footprint" "Halcyon:SOT-563_L1.6-W1.2-P0.50-LS1.6-BL"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8130,7 +8130,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TPS63000DRCR"
+		(symbol "Halcyon:TPS63000DRCR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -8156,7 +8156,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:SON-10_L3.1-W3.1-P0.50-TL-EP"
+			(property "Footprint" "Halcyon:SON-10_L3.1-W3.1-P0.50-TL-EP"
 				(at 0 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8448,7 +8448,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TPS7A2018PDBVR"
+		(symbol "Halcyon:TPS7A2018PDBVR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -8474,7 +8474,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
+			(property "Footprint" "Halcyon:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8669,7 +8669,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TS342A2P-WZ"
+		(symbol "Halcyon:TS342A2P-WZ"
 			(pin_names
 				(hide yes)
 			)
@@ -8698,7 +8698,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:SW-SMD_L4.0-W2.9-LS5.0"
+			(property "Footprint" "Halcyon:SW-SMD_L4.0-W2.9-LS5.0"
 				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8849,7 +8849,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TXS0102DCUR"
+		(symbol "Halcyon:TXS0102DCUR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -8875,7 +8875,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:VSON8_L2.0-W2.3-P0.50-LS3.1-BL"
+			(property "Footprint" "Halcyon:VSON8_L2.0-W2.3-P0.50-LS3.1-BL"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9133,7 +9133,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TYPEC-16P_C53207802"
+		(symbol "Halcyon:TYPEC-16P_C53207802"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -9159,7 +9159,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:USB-C-SMD_TYPEC-16P_C53207802"
+			(property "Footprint" "Halcyon:USB-C-SMD_TYPEC-16P_C53207802"
 				(at 0 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9778,7 +9778,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:USBLC6-2SC6_C2827654"
+		(symbol "Halcyon:USBLC6-2SC6_C2827654"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -9804,7 +9804,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+			(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10015,7 +10015,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:WED0244XXAWPP3N00000"
+		(symbol "Halcyon:WED0244XXAWPP3N00000"
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
@@ -10041,7 +10041,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:OLED-SMD_15P-P0.65"
+			(property "Footprint" "Halcyon:OLED-SMD_15P-P0.65"
 				(at 0 -48.26 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10383,7 +10383,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:XRNR4030-1UH_N"
+		(symbol "Halcyon:XRNR4030-1UH_N"
 			(pin_names
 				(hide yes)
 			)
@@ -10412,7 +10412,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:IND-SMD_L4.1-W4.1-1"
+			(property "Footprint" "Halcyon:IND-SMD_L4.1-W4.1-1"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10577,7 +10577,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:YNR5040-3R3M"
+		(symbol "Halcyon:YNR5040-3R3M"
 			(pin_numbers
 				(hide yes)
 			)
@@ -10609,7 +10609,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:IND-SMD_L5.0-W5.0"
+			(property "Footprint" "Halcyon:IND-SMD_L5.0-W5.0"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11740,7 +11740,7 @@
 		)
 		(uuid "645778fb-d589-432f-8376-3440cc27c1d1")
 	)
-	(text "Uses the MCUs\ninternal pullups"
+	(text "Uses the MCU's\ninternal pullups"
 		(exclude_from_sim no)
 		(at 378.46 226.06 0)
 		(effects
@@ -18296,7 +18296,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:STM32U575RGT6")
+		(lib_id "Halcyon:STM32U575RGT6")
 		(at 345.44 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -18328,7 +18328,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:LQFP-64_L10.0-W10.0-P0.50-LS12.0-BL"
+		(property "Footprint" "Halcyon:LQFP-64_L10.0-W10.0-P0.50-LS12.0-BL"
 			(at 345.948 148.336 0)
 			(hide yes)
 			(show_name no)
@@ -18673,7 +18673,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10C150JB8NNNC")
+		(lib_id "Halcyon:CL10C150JB8NNNC")
 		(at 187.96 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -18787,7 +18787,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A475KO8NNNC")
+		(lib_id "Halcyon:CL10A475KO8NNNC")
 		(at 86.36 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -19135,7 +19135,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TXS0102DCUR")
+		(lib_id "Halcyon:TXS0102DCUR")
 		(at 259.08 269.24 0)
 		(unit 1)
 		(body_style 1)
@@ -19165,7 +19165,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:VSON8_L2.0-W2.3-P0.50-LS3.1-BL"
+		(property "Footprint" "Halcyon:VSON8_L2.0-W2.3-P0.50-LS3.1-BL"
 			(at 259.08 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -19265,7 +19265,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 241.3 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -19377,7 +19377,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 314.96 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -19492,7 +19492,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FRC0603F3481TS")
+		(lib_id "Halcyon:FRC0603F3481TS")
 		(at 91.44 55.88 0)
 		(unit 1)
 		(body_style 1)
@@ -19604,7 +19604,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FRC0603F1004TS")
+		(lib_id "Halcyon:FRC0603F1004TS")
 		(at 116.84 134.62 90)
 		(unit 1)
 		(body_style 1)
@@ -19797,7 +19797,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B106KPQNNNE")
+		(lib_id "Halcyon:CL21B106KPQNNNE")
 		(at 55.88 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -20222,7 +20222,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:AF0603FR-07249KL")
+		(lib_id "Halcyon:AF0603FR-07249KL")
 		(at 68.58 187.96 90)
 		(unit 1)
 		(body_style 1)
@@ -20415,7 +20415,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 256.54 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -21074,7 +21074,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:HX-2X4X3.5CA-2.5N")
+		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
 		(at 190.5 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -21104,7 +21104,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_HX-2X4X3.5CA-2.5N"
+		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
 			(at 190.5 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -21733,7 +21733,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:MPZ1608S221ATA00")
+		(lib_id "Halcyon:MPZ1608S221ATA00")
 		(at 96.52 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -21765,7 +21765,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:L0603"
+		(property "Footprint" "Halcyon:L0603"
 			(at 96.52 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -21847,7 +21847,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 276.86 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -22117,7 +22117,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 241.3 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -22385,7 +22385,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 393.7 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -22733,7 +22733,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A475KO8NNNC")
+		(lib_id "Halcyon:CL10A475KO8NNNC")
 		(at 325.12 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -23002,7 +23002,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 190.5 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -23116,7 +23116,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:SN74LVC1T45DBVR")
+		(lib_id "Halcyon:SN74LVC1T45DBVR")
 		(at 200.66 264.16 0)
 		(unit 1)
 		(body_style 1)
@@ -23146,7 +23146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+		(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
 			(at 200.66 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -23240,7 +23240,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 261.62 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -23506,7 +23506,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A475KO8NNNC")
+		(lib_id "Halcyon:CL10A475KO8NNNC")
 		(at 134.62 35.56 0)
 		(unit 1)
 		(body_style 1)
@@ -23698,7 +23698,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FRC0603F1004TS")
+		(lib_id "Halcyon:FRC0603F1004TS")
 		(at 142.24 68.58 90)
 		(unit 1)
 		(body_style 1)
@@ -23891,7 +23891,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:RC0603FR-07100KL")
+		(lib_id "Halcyon:RC0603FR-07100KL")
 		(at 68.58 198.12 90)
 		(unit 1)
 		(body_style 1)
@@ -24083,7 +24083,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 193.04 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -24276,7 +24276,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FRC0603F1004TS")
+		(lib_id "Halcyon:FRC0603F1004TS")
 		(at 142.24 78.74 90)
 		(unit 1)
 		(body_style 1)
@@ -24468,7 +24468,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:HX-2X4X3.5CA-2.5N")
+		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
 		(at 261.62 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -24498,7 +24498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_HX-2X4X3.5CA-2.5N"
+		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
 			(at 261.62 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24742,7 +24742,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 241.3 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -24932,7 +24932,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:C1608X5R0J156MT000E")
+		(lib_id "Halcyon:C1608X5R0J156MT000E")
 		(at 241.3 93.98 90)
 		(unit 1)
 		(body_style 1)
@@ -25044,7 +25044,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TCC0805X5R336M100FT")
+		(lib_id "Halcyon:TCC0805X5R336M100FT")
 		(at 127 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -25159,7 +25159,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:HX-2X4X3.5CA-2.5N")
+		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
 		(at 190.5 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -25189,7 +25189,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_HX-2X4X3.5CA-2.5N"
+		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
 			(at 190.5 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -25355,7 +25355,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 203.2 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -25548,7 +25548,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 172.72 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -25975,7 +25975,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:RC0603FR-0710KL")
+		(lib_id "Halcyon:RC0603FR-0710KL")
 		(at 187.96 187.96 90)
 		(unit 1)
 		(body_style 1)
@@ -26400,7 +26400,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 88.9 269.24 270)
 		(unit 1)
 		(body_style 1)
@@ -26590,7 +26590,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 76.2 35.56 0)
 		(unit 1)
 		(body_style 1)
@@ -26782,7 +26782,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A226MP8NUNE")
+		(lib_id "Halcyon:CL10A226MP8NUNE")
 		(at 25.4 187.96 0)
 		(unit 1)
 		(body_style 1)
@@ -26974,7 +26974,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A475KO8NNNC")
+		(lib_id "Halcyon:CL10A475KO8NNNC")
 		(at 71.12 35.56 0)
 		(unit 1)
 		(body_style 1)
@@ -27166,7 +27166,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:HX-2X4X3.5CA-2.5N")
+		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
 		(at 190.5 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -27196,7 +27196,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_HX-2X4X3.5CA-2.5N"
+		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
 			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -27284,7 +27284,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 393.7 57.15 0)
 		(unit 1)
 		(body_style 1)
@@ -27399,7 +27399,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:RC0603FR-0710KL")
+		(lib_id "Halcyon:RC0603FR-0710KL")
 		(at 91.44 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -27511,7 +27511,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:SX3B22.5792F0810F30")
+		(lib_id "Halcyon:SX3B22.5792F0810F30")
 		(at 184.15 111.76 270)
 		(unit 1)
 		(body_style 1)
@@ -27598,7 +27598,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 139.7 210.82 0)
 		(unit 1)
 		(body_style 1)
@@ -27713,7 +27713,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10C150JB8NNNC")
+		(lib_id "Halcyon:CL10C150JB8NNNC")
 		(at 187.96 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -27827,7 +27827,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TFPUSH")
+		(lib_id "Halcyon:TFPUSH")
 		(at 358.14 220.98 0)
 		(unit 1)
 		(body_style 1)
@@ -27857,7 +27857,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:TF-SMD_TF-PUSH"
+		(property "Footprint" "Halcyon:TF-SMD_TF-PUSH"
 			(at 358.14 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -27972,7 +27972,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FRC0603F5101TS")
+		(lib_id "Halcyon:FRC0603F5101TS")
 		(at 55.88 38.1 0)
 		(unit 1)
 		(body_style 1)
@@ -28161,7 +28161,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 250.19 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -28273,7 +28273,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 241.3 144.78 0)
 		(unit 1)
 		(body_style 1)
@@ -28385,7 +28385,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:XRNR4030-1UH_N")
+		(lib_id "Halcyon:XRNR4030-1UH_N")
 		(at 60.96 182.88 0)
 		(unit 1)
 		(body_style 1)
@@ -28416,7 +28416,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:IND-SMD_L4.1-W4.1-1"
+		(property "Footprint" "Halcyon:IND-SMD_L4.1-W4.1-1"
 			(at 60.96 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -28654,7 +28654,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPS7A2018PDBVR")
+		(lib_id "Halcyon:TPS7A2018PDBVR")
 		(at 119.38 190.5 0)
 		(unit 1)
 		(body_style 1)
@@ -28684,7 +28684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
+		(property "Footprint" "Halcyon:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
 			(at 119.38 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -28852,7 +28852,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:SN74LVC1T45DBVR")
+		(lib_id "Halcyon:SN74LVC1T45DBVR")
 		(at 259.08 241.3 0)
 		(unit 1)
 		(body_style 1)
@@ -28882,7 +28882,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+		(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
 			(at 259.08 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -29132,7 +29132,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TS342A2P-WZ")
+		(lib_id "Halcyon:TS342A2P-WZ")
 		(at 388.62 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -29162,7 +29162,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_L4.0-W2.9-LS5.0"
+		(property "Footprint" "Halcyon:SW-SMD_L4.0-W2.9-LS5.0"
 			(at 388.62 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -29322,7 +29322,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 99.06 210.82 0)
 		(unit 1)
 		(body_style 1)
@@ -29437,7 +29437,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:WED0244XXAWPP3N00000")
+		(lib_id "Halcyon:WED0244XXAWPP3N00000")
 		(at 93.98 236.22 0)
 		(unit 1)
 		(body_style 1)
@@ -29468,7 +29468,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:OLED-SMD_15P-P0.65"
+		(property "Footprint" "Halcyon:OLED-SMD_15P-P0.65"
 			(at 93.98 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -29634,7 +29634,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:GR0603F178KT5G00")
+		(lib_id "Halcyon:GR0603F178KT5G00")
 		(at 25.4 208.28 90)
 		(unit 1)
 		(body_style 1)
@@ -29716,7 +29716,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 266.7 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -29831,7 +29831,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B106KPQNNNE")
+		(lib_id "Halcyon:CL21B106KPQNNNE")
 		(at 294.64 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -29946,7 +29946,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 287.02 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -30061,7 +30061,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CS43131-CNZR")
+		(lib_id "Halcyon:CS43131-CNZR")
 		(at 215.9 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -30092,7 +30092,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:TQFN-40_L5.0-W5.0-P0.40-TL-EP3.5"
+		(property "Footprint" "Halcyon:TQFN-40_L5.0-W5.0-P0.40-TL-EP3.5"
 			(at 215.9 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -30291,7 +30291,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:C1608X5R0J156MT000E")
+		(lib_id "Halcyon:C1608X5R0J156MT000E")
 		(at 241.3 104.14 90)
 		(unit 1)
 		(body_style 1)
@@ -30403,7 +30403,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B106KPQNNNE")
+		(lib_id "Halcyon:CL21B106KPQNNNE")
 		(at 307.34 223.52 0)
 		(unit 1)
 		(body_style 1)
@@ -30596,7 +30596,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 257.81 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -30708,7 +30708,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 304.8 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -30979,7 +30979,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A475KO8NNNC")
+		(lib_id "Halcyon:CL10A475KO8NNNC")
 		(at 271.78 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -31326,7 +31326,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 182.88 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -31441,7 +31441,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 325.12 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -31556,7 +31556,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:HX-2X4X3.5CA-2.5N")
+		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
 		(at 226.06 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -31586,7 +31586,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_HX-2X4X3.5CA-2.5N"
+		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
 			(at 226.06 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -32063,7 +32063,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TYPEC-16P_C53207802")
+		(lib_id "Halcyon:TYPEC-16P_C53207802")
 		(at 38.1 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -32093,7 +32093,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:USB-C-SMD_TYPEC-16P_C53207802"
+		(property "Footprint" "Halcyon:USB-C-SMD_TYPEC-16P_C53207802"
 			(at 38.1 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -32519,7 +32519,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10A226MP8NUNE")
+		(lib_id "Halcyon:CL10A226MP8NUNE")
 		(at 81.28 187.96 0)
 		(unit 1)
 		(body_style 1)
@@ -32633,7 +32633,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:GR0603F178KT5G00")
+		(lib_id "Halcyon:GR0603F178KT5G00")
 		(at 172.72 185.42 90)
 		(unit 1)
 		(body_style 1)
@@ -33276,7 +33276,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:RC0603FR-0710KL")
+		(lib_id "Halcyon:RC0603FR-0710KL")
 		(at 309.88 137.16 270)
 		(unit 1)
 		(body_style 1)
@@ -33391,7 +33391,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 83.82 238.76 90)
 		(unit 1)
 		(body_style 1)
@@ -33503,7 +33503,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:USBLC6-2SC6_C2827654")
+		(lib_id "Halcyon:USBLC6-2SC6_C2827654")
 		(at 50.8 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -33533,7 +33533,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+		(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -33627,7 +33627,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 99.06 193.04 0)
 		(unit 1)
 		(body_style 1)
@@ -34053,7 +34053,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 147.32 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -34168,7 +34168,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 304.8 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -34283,7 +34283,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:GR0603F178KT5G00")
+		(lib_id "Halcyon:GR0603F178KT5G00")
 		(at 116.84 147.32 90)
 		(unit 1)
 		(body_style 1)
@@ -34365,7 +34365,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 45.72 254 0)
 		(unit 1)
 		(body_style 1)
@@ -34791,7 +34791,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 55.88 254 0)
 		(unit 1)
 		(body_style 1)
@@ -34984,7 +34984,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPS63000DRCR")
+		(lib_id "Halcyon:TPS63000DRCR")
 		(at 88.9 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -35014,7 +35014,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SON-10_L3.1-W3.1-P0.50-TL-EP"
+		(property "Footprint" "Halcyon:SON-10_L3.1-W3.1-P0.50-TL-EP"
 			(at 88.9 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -35123,7 +35123,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:HX-PH2.0-2AWB")
+		(lib_id "Halcyon:HX-PH2.0-2AWB")
 		(at 71.12 71.12 180)
 		(unit 1)
 		(body_style 1)
@@ -35153,7 +35153,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:CONN-SMD_2P-P2.00_HX-PH2.0-2AWB"
+		(property "Footprint" "Halcyon:CONN-SMD_2P-P2.00_HX-PH2.0-2AWB"
 			(at 71.12 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -35319,7 +35319,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 294.64 137.16 0)
 		(unit 1)
 		(body_style 1)
@@ -35434,7 +35434,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPS7A2018PDBVR")
+		(lib_id "Halcyon:TPS7A2018PDBVR")
 		(at 119.38 208.28 0)
 		(unit 1)
 		(body_style 1)
@@ -35464,7 +35464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
+		(property "Footprint" "Halcyon:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
 			(at 119.38 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -35633,7 +35633,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 83.82 271.78 90)
 		(unit 1)
 		(body_style 1)
@@ -35745,7 +35745,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 317.5 223.52 0)
 		(unit 1)
 		(body_style 1)
@@ -35860,7 +35860,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPS7A2018PDBVR")
+		(lib_id "Halcyon:TPS7A2018PDBVR")
 		(at 119.38 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -35890,7 +35890,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
+		(property "Footprint" "Halcyon:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
 			(at 119.38 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -36136,7 +36136,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 139.7 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -36405,7 +36405,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 139.7 193.04 0)
 		(unit 1)
 		(body_style 1)
@@ -36520,7 +36520,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:BQ24232RGTR")
+		(lib_id "Halcyon:BQ24232RGTR")
 		(at 106.68 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -36550,7 +36550,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:VQFN-16_L3.0-W3.0-P0.50-TL-EP"
+		(property "Footprint" "Halcyon:VQFN-16_L3.0-W3.0-P0.50-TL-EP"
 			(at 106.68 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -36677,7 +36677,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:PJ-3938PJ")
+		(lib_id "Halcyon:PJ-3938PJ")
 		(at 266.7 165.1 180)
 		(unit 1)
 		(body_style 1)
@@ -36707,7 +36707,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:PJ-3938PJ"
+		(property "Footprint" "Halcyon:PJ-3938PJ"
 			(at 266.7 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -36885,7 +36885,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:SN74LVC1T45DBVR")
+		(lib_id "Halcyon:SN74LVC1T45DBVR")
 		(at 200.66 241.3 0)
 		(unit 1)
 		(body_style 1)
@@ -36915,7 +36915,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+		(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
 			(at 200.66 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -37086,7 +37086,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 266.7 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -37200,7 +37200,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FRC0603F5101TS")
+		(lib_id "Halcyon:FRC0603F5101TS")
 		(at 55.88 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -37312,7 +37312,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPS62A0569DRLR")
+		(lib_id "Halcyon:TPS62A0569DRLR")
 		(at 45.72 187.96 0)
 		(unit 1)
 		(body_style 1)
@@ -37342,7 +37342,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563_L1.6-W1.2-P0.50-LS1.6-BL"
+		(property "Footprint" "Halcyon:SOT-563_L1.6-W1.2-P0.50-LS1.6-BL"
 			(at 45.72 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -37637,7 +37637,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:HX-2X4X3.5CA-2.5N")
+		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
 		(at 226.06 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -37667,7 +37667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_HX-2X4X3.5CA-2.5N"
+		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
 			(at 226.06 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -37832,7 +37832,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL21B225KOFNNNE")
 		(at 248.92 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -38099,7 +38099,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:HX-2X4X3.5CA-2.5N")
+		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
 		(at 226.06 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -38129,7 +38129,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SW-SMD_HX-2X4X3.5CA-2.5N"
+		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
 			(at 226.06 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -38295,7 +38295,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL10B104KB8NNNC")
 		(at 177.8 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -38409,7 +38409,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 99.06 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -38602,7 +38602,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 83.82 243.84 90)
 		(unit 1)
 		(body_style 1)
@@ -38792,7 +38792,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL10B105KA8NNNC")
 		(at 294.64 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -38985,7 +38985,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:YNR5040-3R3M")
+		(lib_id "Halcyon:YNR5040-3R3M")
 		(at 88.9 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -39016,7 +39016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:IND-SMD_L5.0-W5.0"
+		(property "Footprint" "Halcyon:IND-SMD_L5.0-W5.0"
 			(at 88.9 124.46 0)
 			(hide yes)
 			(show_name no)
