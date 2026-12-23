@@ -16,6 +16,9 @@ Halcyon is designed to be a minimalist, low-power, high-quality digital audio pl
 
 Target design for the custom board. The KiCad project is in [`hardware/`](hardware/).
 
+### Schematic
+![Halcyon schematic](docs/Halcyon.svg)
+
 | Block | Part |
 |---|---|
 | MCU | STM32U575RGT6 (LQFP64) |
