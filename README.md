@@ -59,17 +59,17 @@ FatFs opens files by path, not by number. There is no "open track 4,217". Holdin
 | Area | State |
 |---|---|
 | Port to STM32U575 | Done on a 48-pin prototype board |
-| SD card (FatFs over SPI with DMA) | Implemented on prototype; 4-bit SDIO not yet |
-| WAV DMA playback | Prototype; fixed volume |
-| Library indexing and navigation | Written, untested; index build disabled at startup, staleness check is a stub |
-| Player controls (modes, folders, groups) | Written, not wired up to buttons |
-| Audio metadata parsing | Artist from WAV filename only; no tag parsing |
+| SD card (FatFs over SPI with DMA) | Implemented on prototype  |
+| WAV DMA playback | Prototype |
+| Library indexing and navigation | Written, but untested |
+| Player controls (modes, folders, groups) | Written, but untested |
+| Audio metadata parsing | Ongoing |
 | FLAC / MP3 decode | Not implemented |
-| Display / UI | LVGL initialized; no display driver |
+| Display / UI | Ongoing |
 | CS43131 driver | Not implemented |
 | Schematic | Mostly complete |
 | PCB layout | Not routed |
-| Enclosure | Not designed |
+| Enclosure | Ongoing |
 
 ## Roadmap
 
