@@ -10,7 +10,7 @@
         "drawing_sheet": "",
         "format": "svg",
         "min_pen_width": 847,
-        "output_dir": "./docs/",
+        "output_dir": "./",
         "page_size": "auto",
         "pdf_hierarchical_links": true,
         "pdf_metadata": true,
@@ -30,11 +30,11 @@
   },
   "outputs": [
     {
-      "description": "",
+      "description": "Docs",
       "id": "de0c9878-a416-4790-9bc1-31a005560bc9",
       "only": [],
       "settings": {
-        "output_path": "."
+        "output_path": "../docs"
       },
       "type": "folder"
     }
