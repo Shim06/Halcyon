@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "AF0603FR-07249KL"
+  (symbol "AF0603FR-07249KL"
 		(pin_numbers
 			(hide yes)
 		)
@@ -150,7 +150,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BQ24232RGTR"
+  (symbol "BQ24232RGTR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -575,7 +575,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "C1608X5R0J156MT000E"
+  (symbol "C1608X5R0J156MT000E"
 		(pin_numbers
 			(hide yes)
 		)
@@ -747,7 +747,532 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CL10A226MP8NUNE"
+  (symbol "CL05A104KA5NNNC"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 1.524 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF 25V"
+			(at 3.556 -1.778 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
+			(at 0 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 0 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A104KA5NNNC"
+			(at 0 -20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C100072"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "CL05A104KA5NNNC_0_1"
+			(polyline
+				(pts
+					(xy -1.524 0.508) (xy 1.524 0.508)
+				)
+				(stroke
+					(width 0.3048)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 -0.508) (xy 1.524 -0.508)
+				)
+				(stroke
+					(width 0.3302)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "CL05A104KA5NNNC_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  (symbol "CL05A105KA5NQNC"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 1.27 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1uF 25V"
+			(at 3.048 -1.778 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1uF (105) ±10% 25V"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 0 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 0 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
+			(at 0 -20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "CL05A105KA5NQNC_0_1"
+			(polyline
+				(pts
+					(xy -1.524 0.508) (xy 1.524 0.508)
+				)
+				(stroke
+					(width 0.3048)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 -0.508) (xy 1.524 -0.508)
+				)
+				(stroke
+					(width 0.3302)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "CL05A105KA5NQNC_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  (symbol "CL05A225KA5NUNC"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 1.27 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2uF 25V"
+			(at 3.302 -2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 0 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KA5NUNC"
+			(at 0 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C307418"
+			(at 0 -20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "CL05A225KA5NUNC_0_1"
+			(polyline
+				(pts
+					(xy -1.524 0.508) (xy 1.524 0.508)
+				)
+				(stroke
+					(width 0.3048)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 -0.508) (xy 1.524 -0.508)
+				)
+				(stroke
+					(width 0.3302)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "CL05A225KA5NUNC_1_1"
+			(pin passive line
+				(at 0 2.54 270)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  (symbol "CL10A226MP8NUNE"
 		(pin_numbers
 			(hide yes)
 		)
@@ -919,7 +1444,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CL10A475KO8NNNC"
+  (symbol "CL10A475KO8NNNC"
 		(pin_numbers
 			(hide yes)
 		)
@@ -1094,351 +1619,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CL10B104KB8NNNC"
-		(pin_numbers
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 1.524 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0.1uF 50V"
-			(at 3.556 -1.778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 0 -12.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
-			(at 0 -15.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0.1uF (104) ±10% 50V"
-			(at 0 -22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 -17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
-			(at 0 -20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C1591"
-			(at 0 -17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "CL10B104KB8NNNC_0_1"
-			(polyline
-				(pts
-					(xy -1.524 0.508) (xy 1.524 0.508)
-				)
-				(stroke
-					(width 0.3048)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.524 -0.508) (xy 1.524 -0.508)
-				)
-				(stroke
-					(width 0.3302)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "CL10B104KB8NNNC_1_1"
-			(pin passive line
-				(at 0 2.54 270)
-				(length 2.032)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -2.54 90)
-				(length 2.032)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "CL10B105KA8NNNC"
-		(pin_numbers
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 1.27 2.032 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF 25V"
-			(at 2.794 -1.778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 0 -10.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
-			(at 0 -12.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
-			(at 0 -22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 -15.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B105KA8NNNC"
-			(at 0 -17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C29936"
-			(at 0 -20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "CL10B105KA8NNNC_0_1"
-			(polyline
-				(pts
-					(xy -1.524 0.508) (xy 1.524 0.508)
-				)
-				(stroke
-					(width 0.3048)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.524 -0.508) (xy 1.524 -0.508)
-				)
-				(stroke
-					(width 0.3302)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "CL10B105KA8NNNC_1_1"
-			(pin passive line
-				(at 0 2.54 270)
-				(length 2.032)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -2.54 90)
-				(length 2.032)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "CL10C150JB8NNNC"
+  (symbol "CL10C150JB8NNNC"
 		(pin_numbers
 			(hide yes)
 		)
@@ -1610,7 +1791,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CL21B106KPQNNNE"
+  (symbol "CL21B106KPQNNNE"
 		(pin_numbers
 			(hide yes)
 		)
@@ -1784,179 +1965,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CL21B225KOFNNNE"
-		(pin_numbers
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "C"
-			(at 1.778 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2uF 16V"
-			(at 3.302 -1.778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 0 -12.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
-			(at 0 -15.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2.2uF (225) ±10% 16V"
-			(at 0 -25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 0 -17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL21B225KOFNNNE"
-			(at 0 -20.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C28234"
-			(at 0 -22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "CL21B225KOFNNNE_0_1"
-			(polyline
-				(pts
-					(xy -1.524 0.508) (xy 1.524 0.508)
-				)
-				(stroke
-					(width 0.3048)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.524 -0.508) (xy 1.524 -0.508)
-				)
-				(stroke
-					(width 0.3302)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "CL21B225KOFNNNE_1_1"
-			(pin passive line
-				(at 0 2.54 270)
-				(length 2.032)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -2.54 90)
-				(length 2.032)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "CS43131-CNZR"
+  (symbol "CS43131-CNZR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2812,7 +2821,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ESDA6V1BC6"
+  (symbol "ESDA6V1BC6"
 		(pin_names
 			(hide yes)
 		)
@@ -3439,7 +3448,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FRC0603F1004TS"
+  (symbol "FRC0603F1004TS"
 		(pin_numbers
 			(hide yes)
 		)
@@ -3598,7 +3607,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FRC0603F3481TS"
+  (symbol "FRC0603F3481TS"
 		(pin_numbers
 			(hide yes)
 		)
@@ -3746,7 +3755,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FRC0603F5101TS"
+  (symbol "FRC0603F5101TS"
 		(pin_numbers
 			(hide yes)
 		)
@@ -3905,7 +3914,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "GR0603F178KT5G00"
+  (symbol "GR0603F178KT5G00"
 		(pin_numbers
 			(hide yes)
 		)
@@ -4020,7 +4029,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "HX-2X4X3.5CA-2.5N"
+  (symbol "HX-2X4X3.5CA-2.5N"
 		(pin_names
 			(hide yes)
 		)
@@ -4227,7 +4236,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "HX-PH2.0-2AWB"
+  (symbol "HX-PH2.0-2AWB"
 		(pin_names
 			(hide yes)
 		)
@@ -4460,7 +4469,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MPZ1608S221ATA00"
+  (symbol "MPZ1608S221ATA00"
 		(pin_numbers
 			(hide yes)
 		)
@@ -4647,7 +4656,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MSK12C02G15-B"
+  (symbol "MSK12C02G15-B"
 		(pin_names
 			(hide yes)
 		)
@@ -5016,7 +5025,7 @@
 			(pin power_in line
 				(at 7.62 0 180)
 				(length 2.54)
-				(name "GND"
+				(name "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5035,7 +5044,7 @@
 				(at 7.62 0 180)
 				(length 2.54)
 				(hide yes)
-				(name "GND"
+				(name "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5053,7 +5062,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PJ-3938PJ"
+  (symbol "PJ-3938PJ"
 		(pin_numbers
 			(hide yes)
 		)
@@ -5416,7 +5425,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RC0603FR-07100KL"
+  (symbol "RC0603FR-07100KL"
 		(pin_numbers
 			(hide yes)
 		)
@@ -5575,7 +5584,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RC0603FR-0710KL"
+  (symbol "RC0603FR-0710KL"
 		(pin_numbers
 			(hide yes)
 		)
@@ -5734,7 +5743,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "SN74LVC1T45DBVR"
+  (symbol "SN74LVC1T45DBVR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -5960,7 +5969,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "STM32U575RGT6"
+  (symbol "STM32U575RGT6"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7746,7 +7755,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "SX3B22.5792F0810F30"
+  (symbol "SX3B22.5792F0810F30"
 		(pin_names
 			(hide yes)
 		)
@@ -7946,7 +7955,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TCC0805X5R336M100FT"
+  (symbol "TCC0805X5R336M100FT"
 		(pin_numbers
 			(hide yes)
 		)
@@ -8107,7 +8116,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TFPUSH"
+  (symbol "TFPUSH"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -8473,7 +8482,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TPS62A0569DRLR"
+  (symbol "TPS62A0569DRLR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -8668,7 +8677,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TPS63000DRCR"
+  (symbol "TPS63000DRCR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -8986,7 +8995,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TPS7A2018PDBVR"
+  (symbol "TPS7A2018PDBVR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9207,7 +9216,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TS342A2P-WZ"
+  (symbol "TS342A2P-WZ"
 		(pin_names
 			(hide yes)
 		)
@@ -9387,7 +9396,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TXS0102DCUR"
+  (symbol "TXS0102DCUR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9671,7 +9680,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TYPEC-16P_C53207802"
+  (symbol "TYPEC-16P_C53207802"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -10316,7 +10325,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "USBLC6-2SC6_C2827654"
+  (symbol "USBLC6-2SC6_C2827654"
 		(pin_names
 			(hide yes)
 		)
@@ -10796,7 +10805,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "WED0244XXAWPP3N00000"
+  (symbol "WED0244XXAWPP3N00000"
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
@@ -11164,7 +11173,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XRNR4030-1UH_N"
+  (symbol "XRNR4030-1UH_N"
 		(pin_names
 			(hide yes)
 		)
@@ -11358,7 +11367,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "YNR5040-3R3M"
+  (symbol "YNR5040-3R3M"
 		(pin_numbers
 			(hide yes)
 		)

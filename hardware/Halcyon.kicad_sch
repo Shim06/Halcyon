@@ -1589,350 +1589,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Halcyon:CL10B104KB8NNNC"
-			(pin_numbers
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 1.524 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "0.1uF 50V"
-				(at 3.556 -1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "0.1uF (104) ±10% 50V"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "SAMSUNG(三星)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "CL10B104KB8NNNC"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C1591"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CL10B104KB8NNNC_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CL10B104KB8NNNC_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Halcyon:CL10B105KA8NNNC"
-			(pin_numbers
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 1.27 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "1uF 25V"
-				(at 2.794 -1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1uF (105) ±10% 25V X7R"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "SAMSUNG(三星)"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "CL10B105KA8NNNC"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C29936"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CL10B105KA8NNNC_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CL10B105KA8NNNC_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Halcyon:CL10C150JB8NNNC"
 			(pin_numbers
 				(hide yes)
@@ -2240,178 +1896,6 @@
 				)
 			)
 			(symbol "CL21B106KPQNNNE_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Halcyon:CL21B225KOFNNNE"
-			(pin_numbers
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 1.778 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "2.2uF 16V"
-				(at 3.302 -1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "2.2uF (225) ±10% 16V"
-				(at 0 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "SAMSUNG(三星)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "CL21B225KOFNNNE"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C28234"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CL21B225KOFNNNE_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CL21B225KOFNNNE_1_1"
 				(pin passive line
 					(at 0 2.54 270)
 					(length 2.032)
@@ -12050,6 +11534,531 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Halcyon:CL05A104KA5NNNC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 1.524 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0.1uF 25V"
+				(at 3.556 -1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "SAMSUNG(三星)"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL05A104KA5NNNC"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C100072"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CL05A104KA5NNNC_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CL05A104KA5NNNC_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Halcyon:CL05A105KA5NQNC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 1.27 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1uF 25V"
+				(at 3.048 -1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1uF (105) ±10% 25V"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "SAMSUNG(三星)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL05A105KA5NQNC"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C52923"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CL05A105KA5NQNC_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CL05A105KA5NQNC_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Halcyon:CL05A225KA5NUNC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 1.27 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2.2uF 25V"
+				(at 3.302 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "SAMSUNG(三星)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL05A225KA5NUNC"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C307418"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CL05A225KA5NUNC_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CL05A225KA5NUNC_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+1V8"
 			(power global)
 			(pin_numbers
@@ -13890,6 +13899,10 @@
 		(uuid "0196a4df-bf32-4d60-8b61-3a1591d390d1")
 	)
 	(no_connect
+		(at 363.22 66.04)
+		(uuid "0b7913b9-1c96-4b20-be4d-e065b412fdd1")
+	)
+	(no_connect
 		(at 363.22 93.98)
 		(uuid "0ccd4c42-e32f-40ae-a325-e942b1801300")
 	)
@@ -13976,6 +13989,10 @@
 	(no_connect
 		(at 256.54 182.88)
 		(uuid "ca8e508e-dcd4-473c-8958-435762d47b5a")
+	)
+	(no_connect
+		(at 193.04 101.6)
+		(uuid "cebdb4ba-0bd3-4f3e-a792-922b9dcda3c8")
 	)
 	(no_connect
 		(at 264.16 40.64)
@@ -15971,16 +15988,6 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 66.04) (xy 363.22 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77a2ac93-b5b3-4199-9f9c-fa1a8a25b872")
-	)
-	(wire
-		(pts
 			(xy 142.24 73.66) (xy 147.32 73.66)
 		)
 		(stroke
@@ -17288,16 +17295,6 @@
 			(type default)
 		)
 		(uuid "bb9a6f86-e4b2-4029-9eb4-df72a14904d4")
-	)
-	(wire
-		(pts
-			(xy 175.26 101.6) (xy 193.04 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc4e1a75-3b7d-41c2-bc4d-7769e93aca4b")
 	)
 	(wire
 		(pts
@@ -19379,16 +19376,6 @@
 		)
 		(uuid "a68551ff-2239-4a68-ba04-8224d407d188")
 	)
-	(label "SPI1_MISO"
-		(at 373.38 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a6b2fbe4-c1db-4a55-8ad9-7bcde100f059")
-	)
 	(label "BTN_VOL+"
 		(at 317.5 78.74 0)
 		(effects
@@ -19488,16 +19475,6 @@
 			(justify right bottom)
 		)
 		(uuid "afd62d66-9f47-4f01-95a5-49aac50f3ef8")
-	)
-	(label "DAC_CLK"
-		(at 175.26 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b19bafa8-75fc-424c-a23a-df0ec0886623")
 	)
 	(label "BTN_VOL-"
 		(at 317.5 81.28 0)
@@ -20766,7 +20743,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 241.3 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -20786,7 +20763,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 244.602 113.792 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20796,7 +20773,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 241.3 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -20807,7 +20784,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 241.3 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -20818,7 +20795,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 241.3 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -20840,7 +20817,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 241.3 127 0)
 			(hide yes)
 			(show_name no)
@@ -20851,7 +20828,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 241.3 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -20878,7 +20855,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 314.96 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -20900,7 +20877,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 317.5 34.2963 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20911,7 +20888,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 314.96 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -20922,7 +20899,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 314.96 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -20933,7 +20910,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 314.96 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -20955,7 +20932,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 314.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -20966,7 +20943,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 314.96 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -21916,7 +21893,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 256.54 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -21938,7 +21915,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 259.08 219.7163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21949,7 +21926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 256.54 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -21960,7 +21937,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 256.54 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -21971,7 +21948,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 256.54 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -21993,7 +21970,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 256.54 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -22004,7 +21981,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 256.54 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -23348,7 +23325,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 276.86 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -23370,7 +23347,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 279.4 219.7163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23381,7 +23358,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 276.86 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -23392,7 +23369,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 276.86 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -23403,7 +23380,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 276.86 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -23425,7 +23402,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 276.86 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -23436,7 +23413,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 276.86 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -23618,7 +23595,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 241.3 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -23638,7 +23615,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 244.856 136.144 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23648,7 +23625,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 241.3 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -23659,7 +23636,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 241.3 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -23670,7 +23647,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 241.3 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -23692,7 +23669,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 241.3 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -23703,7 +23680,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 241.3 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -23886,7 +23863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 393.7 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -23908,7 +23885,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 396.24 34.2963 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23919,7 +23896,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 393.7 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -23930,7 +23907,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 393.7 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -23941,7 +23918,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 393.7 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -23963,7 +23940,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 393.7 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -23974,7 +23951,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 393.7 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -24580,7 +24557,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 190.5 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -24601,7 +24578,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 185.166 98.044 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24612,7 +24589,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 190.5 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -24623,7 +24600,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 190.5 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -24634,7 +24611,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 190.5 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -24656,7 +24633,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 190.5 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -24667,7 +24644,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 190.5 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -24818,7 +24795,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 261.62 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -24838,7 +24815,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 265.176 131.318 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24848,7 +24825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 261.62 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -24859,7 +24836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 261.62 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -24870,7 +24847,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 261.62 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -24892,7 +24869,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 261.62 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -24903,7 +24880,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 261.62 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -25584,7 +25561,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 193.04 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -25606,7 +25583,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 195.58 219.7163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25617,7 +25594,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 193.04 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -25628,7 +25605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 193.04 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -25639,7 +25616,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 193.04 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -25661,7 +25638,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 193.04 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -25672,7 +25649,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 193.04 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -26125,7 +26102,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 241.3 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -26145,7 +26122,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 245.872 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26155,7 +26132,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 241.3 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -26166,7 +26143,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 241.3 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26177,7 +26154,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 241.3 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -26199,7 +26176,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 241.3 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -26210,7 +26187,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 241.3 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -26738,7 +26715,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 203.2 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -26760,7 +26737,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 205.74 219.7163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26771,7 +26748,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 203.2 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -26782,7 +26759,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 203.2 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -26793,7 +26770,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 203.2 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -26815,7 +26792,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 203.2 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -26826,7 +26803,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 203.2 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -26931,7 +26908,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 172.72 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -26953,7 +26930,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 175.26 219.7163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26964,7 +26941,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 172.72 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -26975,7 +26952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 172.72 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -26986,7 +26963,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 172.72 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -27008,7 +26985,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 172.72 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -27019,7 +26996,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 172.72 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -27783,7 +27760,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 88.9 269.24 270)
 		(unit 1)
 		(body_style 1)
@@ -27803,7 +27780,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 85.344 267.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27813,7 +27790,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 81.28 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -27824,7 +27801,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 78.74 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -27835,7 +27812,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 66.04 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -27857,7 +27834,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 73.66 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -27868,7 +27845,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 71.12 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -27973,7 +27950,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 76.2 35.56 0)
 		(unit 1)
 		(body_style 1)
@@ -28006,7 +27983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 76.2 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -28017,7 +27994,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 76.2 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -28028,7 +28005,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 76.2 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -28050,7 +28027,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 76.2 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -28061,7 +28038,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 76.2 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -28667,7 +28644,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 393.7 57.15 0)
 		(unit 1)
 		(body_style 1)
@@ -28689,7 +28666,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 396.24 58.4263 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28700,7 +28677,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 393.7 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -28711,7 +28688,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 393.7 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -28722,7 +28699,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 393.7 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -28744,7 +28721,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 393.7 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -28755,7 +28732,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 393.7 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -29058,7 +29035,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 139.7 210.82 0)
 		(unit 1)
 		(body_style 1)
@@ -29091,7 +29068,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 139.7 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -29102,7 +29079,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 139.7 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -29113,7 +29090,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 139.7 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -29135,7 +29112,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 139.7 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -29146,7 +29123,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 139.7 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -29621,7 +29598,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 250.19 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -29641,7 +29618,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 253.238 105.664 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29651,7 +29628,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 250.19 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -29662,7 +29639,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 250.19 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -29673,7 +29650,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 250.19 127 0)
 			(hide yes)
 			(show_name no)
@@ -29695,7 +29672,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 250.19 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -29706,7 +29683,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 250.19 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -29733,7 +29710,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 241.3 144.78 0)
 		(unit 1)
 		(body_style 1)
@@ -29753,7 +29730,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 245.872 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29763,7 +29740,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 241.3 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -29774,7 +29751,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 241.3 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -29785,7 +29762,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 241.3 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -29807,7 +29784,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 241.3 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -29818,7 +29795,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 241.3 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -30782,7 +30759,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 99.06 210.82 0)
 		(unit 1)
 		(body_style 1)
@@ -30815,7 +30792,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -30826,7 +30803,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 99.06 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -30837,7 +30814,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 99.06 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -30859,7 +30836,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 99.06 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -30870,7 +30847,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 99.06 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -31176,7 +31153,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 266.7 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -31198,7 +31175,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 269.24 219.7163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31209,7 +31186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 266.7 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -31220,7 +31197,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 266.7 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -31231,7 +31208,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 266.7 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -31253,7 +31230,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 266.7 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -31264,7 +31241,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 266.7 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -31406,7 +31383,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 287.02 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -31428,7 +31405,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 289.56 219.7163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31439,7 +31416,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 287.02 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -31450,7 +31427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 287.02 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -31461,7 +31438,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 287.02 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -31483,7 +31460,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 287.02 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -31494,7 +31471,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 287.02 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -32056,7 +32033,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 257.81 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -32076,7 +32053,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 260.858 105.664 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32086,7 +32063,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 257.81 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -32097,7 +32074,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 257.81 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -32108,7 +32085,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 257.81 127 0)
 			(hide yes)
 			(show_name no)
@@ -32130,7 +32107,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 257.81 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -32141,7 +32118,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 257.81 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -32168,7 +32145,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 304.8 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -32190,7 +32167,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 307.34 64.7763 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32201,7 +32178,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 304.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -32212,7 +32189,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 304.8 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -32223,7 +32200,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 304.8 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -32245,7 +32222,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 304.8 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -32256,7 +32233,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 304.8 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -32786,7 +32763,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 182.88 218.44 0)
 		(unit 1)
 		(body_style 1)
@@ -32808,7 +32785,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 185.42 219.7163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32819,7 +32796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.88 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -32830,7 +32807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 182.88 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -32841,7 +32818,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 182.88 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -32863,7 +32840,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 182.88 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -32874,7 +32851,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 182.88 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -32901,7 +32878,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 325.12 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -32923,7 +32900,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 327.66 34.2963 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32934,7 +32911,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 325.12 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -32945,7 +32922,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 325.12 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -32956,7 +32933,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 325.12 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -32978,7 +32955,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 325.12 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -32989,7 +32966,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 325.12 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -34851,7 +34828,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 83.82 238.76 90)
 		(unit 1)
 		(body_style 1)
@@ -34881,7 +34858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 93.98 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34892,7 +34869,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 96.52 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34903,7 +34880,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 106.68 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34925,7 +34902,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 101.6 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34936,7 +34913,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 104.14 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -34963,7 +34940,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 99.06 193.04 0)
 		(unit 1)
 		(body_style 1)
@@ -34996,7 +34973,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -35007,7 +34984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 99.06 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -35018,7 +34995,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 99.06 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -35040,7 +35017,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 99.06 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -35051,7 +35028,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 99.06 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -35389,7 +35366,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 147.32 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -35411,7 +35388,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 149.86 80.0163 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35422,7 +35399,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 147.32 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -35433,7 +35410,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 147.32 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -35444,7 +35421,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 147.32 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -35466,7 +35443,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 147.32 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -35477,7 +35454,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 147.32 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -35504,7 +35481,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 304.8 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -35526,7 +35503,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 307.34 34.2963 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35537,7 +35514,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 304.8 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -35548,7 +35525,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 304.8 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -35559,7 +35536,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 304.8 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -35581,7 +35558,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 304.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -35592,7 +35569,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 304.8 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -35827,7 +35804,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 45.72 254 0)
 		(unit 1)
 		(body_style 1)
@@ -35860,7 +35837,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 45.72 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -35871,7 +35848,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 45.72 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -35882,7 +35859,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 45.72 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -35904,7 +35881,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 45.72 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -35915,7 +35892,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 45.72 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -36253,7 +36230,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 55.88 254 0)
 		(unit 1)
 		(body_style 1)
@@ -36286,7 +36263,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 55.88 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -36297,7 +36274,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 55.88 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -36308,7 +36285,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 55.88 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -36330,7 +36307,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 55.88 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -36341,7 +36318,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 55.88 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -36781,7 +36758,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 294.64 137.16 0)
 		(unit 1)
 		(body_style 1)
@@ -36803,7 +36780,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 297.18 138.4363 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36814,7 +36791,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 294.64 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -36825,7 +36802,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 294.64 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -36836,7 +36813,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 294.64 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -36858,7 +36835,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 294.64 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -36869,7 +36846,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 294.64 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -37095,7 +37072,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 83.82 271.78 90)
 		(unit 1)
 		(body_style 1)
@@ -37115,7 +37092,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 80.01 274.574 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37125,7 +37102,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -37136,7 +37113,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 93.98 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -37147,7 +37124,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 106.68 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -37169,7 +37146,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 99.06 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -37180,7 +37157,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 101.6 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -37207,7 +37184,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 317.5 223.52 0)
 		(unit 1)
 		(body_style 1)
@@ -37229,7 +37206,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 320.04 224.7963 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37240,7 +37217,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 317.5 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -37251,7 +37228,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 317.5 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -37262,7 +37239,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 317.5 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -37284,7 +37261,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 317.5 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -37295,7 +37272,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 317.5 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -37722,7 +37699,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 139.7 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -37755,7 +37732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -37766,7 +37743,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 139.7 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -37777,7 +37754,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 139.7 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -37799,7 +37776,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 139.7 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -37810,7 +37787,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 139.7 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -37991,7 +37968,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 139.7 193.04 0)
 		(unit 1)
 		(body_style 1)
@@ -38024,7 +38001,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 139.7 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -38035,7 +38012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 139.7 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -38046,7 +38023,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 139.7 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -38068,7 +38045,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 139.7 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -38079,7 +38056,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 139.7 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -38672,7 +38649,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 266.7 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -38693,7 +38670,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 261.112 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38704,7 +38681,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 266.7 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -38715,7 +38692,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 266.7 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -38726,7 +38703,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 266.7 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -38748,7 +38725,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 266.7 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -38759,7 +38736,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 266.7 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -39341,7 +39318,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL21B225KOFNNNE")
+		(lib_id "Halcyon:CL05A225KA5NUNC")
 		(at 248.92 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -39361,7 +39338,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF 16V"
+		(property "Value" "2.2uF 25V"
 			(at 252.222 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39371,7 +39348,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 248.92 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -39382,7 +39359,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B225KOFNNNE_2-2uF-225-10-16V_C28234.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C307418.pdf"
 			(at 248.92 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -39393,7 +39370,7 @@
 				)
 			)
 		)
-		(property "Description" "2.2uF (225) ±10% 16V"
+		(property "Description" ""
 			(at 248.92 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -39415,7 +39392,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B225KOFNNNE"
+		(property "MPN" "CL05A225KA5NUNC"
 			(at 248.92 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -39426,7 +39403,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C28234"
+		(property "LCSC Part" "C307418"
 			(at 248.92 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -39804,7 +39781,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B104KB8NNNC")
+		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 177.8 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -39825,7 +39802,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 25V"
 			(at 172.466 92.964 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39836,7 +39813,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -39847,7 +39824,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B104KB8NNNC_100nF-104-10-50V_C1591.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
 			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -39858,7 +39835,7 @@
 				)
 			)
 		)
-		(property "Description" "0.1uF (104) ±10% 50V"
+		(property "Description" ""
 			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -39880,7 +39857,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL05A104KA5NNNC"
 			(at 177.8 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -39891,7 +39868,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1591"
+		(property "LCSC Part" "C100072"
 			(at 177.8 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -39918,7 +39895,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 99.06 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -39951,7 +39928,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -39962,7 +39939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 99.06 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -39973,7 +39950,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 99.06 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -39995,7 +39972,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 99.06 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -40006,7 +39983,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 99.06 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -40311,7 +40288,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 83.82 243.84 90)
 		(unit 1)
 		(body_style 1)
@@ -40341,7 +40318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 93.98 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -40352,7 +40329,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 96.52 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -40363,7 +40340,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 106.68 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -40385,7 +40362,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 101.6 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -40396,7 +40373,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 104.14 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -40501,7 +40478,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:CL10B105KA8NNNC")
+		(lib_id "Halcyon:CL05A105KA5NQNC")
 		(at 294.64 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -40534,7 +40511,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 294.64 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -40545,7 +40522,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10B105KA8NNNC_1uF-105-10-25V-X7R_C29936.html"
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
 			(at 294.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -40556,7 +40533,7 @@
 				)
 			)
 		)
-		(property "Description" "1uF (105) ±10% 25V X7R"
+		(property "Description" "1uF (105) ±10% 25V"
 			(at 294.64 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -40578,7 +40555,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B105KA8NNNC"
+		(property "MPN" "CL05A105KA5NQNC"
 			(at 294.64 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -40589,7 +40566,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C29936"
+		(property "LCSC Part" "C52923"
 			(at 294.64 83.82 0)
 			(hide yes)
 			(show_name no)
