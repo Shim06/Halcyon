@@ -34532,7 +34532,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x06_P1.00mm_Vertical"
 			(at 353.06 177.8 0)
 			(hide yes)
 			(show_name no)
