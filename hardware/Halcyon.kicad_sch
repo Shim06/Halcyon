@@ -3307,6 +3307,633 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Halcyon:ESDA6V1BC6"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ESDA6V1BC6"
+				(at 7.62 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/TVS_STMicroelectronics-ESDA6V1BC6_C495220.html"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ST(意法半导体)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ESDA6V1BC6"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C495220"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TVS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ESDA6V1BC6_0_0"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ESDA6V1BC6_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.715 2.54) (xy -4.445 2.54) (xy -4.445 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.715 -1.016) (xy -5.715 -1.27) (xy -4.445 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -4.445 1.27) (xy -5.715 1.27) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -1.27) (xy -5.715 0) (xy -4.445 0) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 2.54) (xy -1.905 2.54) (xy -1.905 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -1.016) (xy -3.175 -1.27) (xy -1.905 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -1.905 1.27) (xy -3.175 1.27) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy -3.175 0) (xy -1.905 0) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 2.54) (xy 3.175 2.54) (xy 3.175 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 -1.016) (xy 1.905 -1.27) (xy 3.175 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 3.175 1.27) (xy 1.905 1.27) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 2.54) (xy 5.715 2.54) (xy 5.715 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -1.016) (xy 4.445 -1.27) (xy 5.715 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.715 1.27) (xy 4.445 1.27) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -1.27) (xy 4.445 0) (xy 5.715 0) (xy 5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ESDA6V1BC6_1_1"
+				(pin passive line
+					(at -5.08 7.62 270)
+					(length 2.54)
+					(name "TVS1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 7.62 270)
+					(length 2.54)
+					(name "TVS2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 7.62 270)
+					(length 2.54)
+					(name "TVS3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 270)
+					(length 2.54)
+					(name "TVS4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Halcyon:FRC0603F1004TS"
 			(pin_numbers
 				(hide yes)
@@ -4505,6 +5132,412 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Halcyon:MSK12C02G15-B"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at -7.62 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MSK12C02G15-B"
+				(at -2.54 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Halcyon:SW-SMD_MSK12C02G15-B"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C22435661.pdf"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "HanElectricity(瀚源)"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "MSK12C02G15-B"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C22435661"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Slide Switches"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MSK12C02G15-B_0_1"
+				(polyline
+					(pts
+						(xy -7.62 3.81) (xy -7.62 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 2.03) (xy -7.62 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 1.27) (xy -7.87 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 1.27) (xy -7.37 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.32 1.27) (xy -3.05 1.27) (xy -3.05 0) (xy 1.78 0) (xy 1.78 1.27) (xy 3.3 1.27) (xy 3.3 -1.27)
+						(xy -4.57 -1.27) (xy -4.57 1.27) (xy -4.32 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 1.27) (xy -4.06 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.76 -2.79) (xy 0.76 -2.79)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 -3.05) (xy 0.51 -3.05)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.25 -3.3) (xy 0.25 -3.3)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.81) (xy 0 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.05) (xy -3.81 3.05) (xy -3.81 1.27) (xy -3.56 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.03) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy -0.25 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0.25 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 3.81) (xy 2.54 1.27) (xy 2.79 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 2.29 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.082 0) (xy 4.062 0) (xy 4.06 -2.29) (xy 0 -2.29) (xy 0 -2.79)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 5.08 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9778,6 +10811,486 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Halcyon:USBLC6-2SC6_C2827654"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.08 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "USBLC6-2SC6"
+				(at 10.16 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2827654.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TECH PUBLIC(台舟)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "USBLC6-2SC6"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2827654"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ESD Protection Devices"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_C2827654_0_0"
+				(circle
+					(center -1.524 2.54)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.508 4.572)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.508 -2.032)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.508 4.572)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.508 -2.032)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.524 0)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_C2827654_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 3.048) (xy -1.016 3.048) (xy -1.524 4.064) (xy -2.032 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.508) (xy -1.016 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 4.064) (xy -2.032 4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -1.524) (xy -2.032 -1.524) (xy -1.524 -0.508) (xy -1.016 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 1.397) (xy -0.508 1.778) (xy 0.508 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08) (xy -0.508 4.572) (xy 0.508 4.572) (xy 0 4.064) (xy 0 -1.524) (xy -0.508 -2.032) (xy 0.508 -2.032)
+						(xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0.762) (xy -0.508 0.762) (xy 0 1.778) (xy 0.508 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 4.064) (xy 2.032 4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -0.508) (xy 2.032 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 3.048) (xy 1.016 3.048) (xy 1.524 4.064) (xy 2.032 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.524) (xy 1.016 -1.524) (xy 1.524 -0.508) (xy 2.032 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_C2827654_1_1"
+				(rectangle
+					(start -2.54 5.334)
+					(end 2.54 -2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 4.572) (xy -1.524 4.572) (xy -1.524 -2.032) (xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -2.032) (xy 1.524 -2.032) (xy 1.524 4.572) (xy 0.508 4.572)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Halcyon:WED0244XXAWPP3N00000"
 			(exclude_from_sim no)
 			(in_bom no)
@@ -10527,1519 +12040,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Halcyon:ESDA6V1BC6"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 2.54 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ESDA6V1BC6"
-				(at 7.62 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/TVS_STMicroelectronics-ESDA6V1BC6_C495220.html"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "ST(意法半导体)"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "ESDA6V1BC6"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C495220"
-				(at 0 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TVS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ESDA6V1BC6_0_0"
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "COM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "ESDA6V1BC6_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.715 2.54) (xy -4.445 2.54) (xy -4.445 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.715 -1.016) (xy -5.715 -1.27) (xy -4.445 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy -5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 2.54) (xy -5.08 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 2.54) (xy -4.445 1.27) (xy -5.715 1.27) (xy -5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -1.27) (xy -5.715 0) (xy -4.445 0) (xy -5.08 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy -5.08 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 2.54) (xy -1.905 2.54) (xy -1.905 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 -1.016) (xy -3.175 -1.27) (xy -1.905 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 5.08) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -1.905 1.27) (xy -3.175 1.27) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy -3.175 0) (xy -1.905 0) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.54 -2.54)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 2.54) (xy 3.175 2.54) (xy 3.175 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 -1.016) (xy 1.905 -1.27) (xy 3.175 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 3.175 1.27) (xy 1.905 1.27) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 -2.54)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.445 2.54) (xy 5.715 2.54) (xy 5.715 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.445 -1.016) (xy 4.445 -1.27) (xy 5.715 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 5.08) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 5.08 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 5.715 1.27) (xy 4.445 1.27) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -1.27) (xy 4.445 0) (xy 5.715 0) (xy 5.08 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 5.08 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ESDA6V1BC6_1_1"
-				(pin passive line
-					(at -5.08 7.62 270)
-					(length 2.54)
-					(name "TVS1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 7.62 270)
-					(length 2.54)
-					(name "TVS2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 7.62 270)
-					(length 2.54)
-					(name "TVS3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(hide yes)
-					(name "COM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 7.62 270)
-					(length 2.54)
-					(name "TVS4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Halcyon:MSK12C02G15-B"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at -7.62 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MSK12C02G15-B"
-				(at -2.54 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Halcyon:SW-SMD_MSK12C02G15-B"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C22435661.pdf"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "HanElectricity(瀚源)"
-				(at 0 -16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "MSK12C02G15-B"
-				(at 0 -19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C22435661"
-				(at 0 -21.59 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Slide Switches"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MSK12C02G15-B_0_1"
-				(polyline
-					(pts
-						(xy -7.62 3.81) (xy -7.62 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 2.03) (xy -7.62 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 1.27) (xy -7.87 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 1.27) (xy -7.37 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.32 1.27) (xy -3.05 1.27) (xy -3.05 0) (xy 1.78 0) (xy 1.78 1.27) (xy 3.3 1.27) (xy 3.3 -1.27)
-						(xy -4.57 -1.27) (xy -4.57 1.27) (xy -4.32 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 1.27) (xy -4.06 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.76 -2.79) (xy 0.76 -2.79)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.51 -3.05) (xy 0.51 -3.05)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.25 -3.3) (xy 0.25 -3.3)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 3.81) (xy 0 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 3.05) (xy -3.81 3.05) (xy -3.81 1.27) (xy -3.56 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.03) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy -0.25 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0.25 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 3.81) (xy 2.54 1.27) (xy 2.79 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.29 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.082 0) (xy 4.062 0) (xy 4.06 -2.29) (xy 0 -2.29) (xy 0 -2.79)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -7.62 5.08 270)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Halcyon:USBLC6-2SC6_C2827654"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 5.08 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "USBLC6-2SC6"
-				(at 10.16 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Halcyon:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C2827654.pdf"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "TECH PUBLIC(台舟)"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "USBLC6-2SC6"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C2827654"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "ESD Protection Devices"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "USBLC6-2SC6_C2827654_0_0"
-				(circle
-					(center -1.524 2.54)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -0.508 4.572)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -0.508 -2.032)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0.508 4.572)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0.508 -2.032)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.524 0)
-					(radius 0.0001)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USBLC6-2SC6_C2827654_0_1"
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 3.048) (xy -1.016 3.048) (xy -1.524 4.064) (xy -2.032 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.508) (xy -1.016 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 4.064) (xy -2.032 4.064)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -1.524) (xy -2.032 -1.524) (xy -1.524 -0.508) (xy -1.016 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 1.397) (xy -0.508 1.778) (xy 0.508 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.08) (xy -0.508 4.572) (xy 0.508 4.572) (xy 0 4.064) (xy 0 -1.524) (xy -0.508 -2.032) (xy 0.508 -2.032)
-						(xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 0.762) (xy -0.508 0.762) (xy 0 1.778) (xy 0.508 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 4.064) (xy 2.032 4.064)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 -0.508) (xy 2.032 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 3.048) (xy 1.016 3.048) (xy 1.524 4.064) (xy 2.032 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -1.524) (xy 1.016 -1.524) (xy 1.524 -0.508) (xy 2.032 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USBLC6-2SC6_C2827654_1_1"
-				(rectangle
-					(start -2.54 5.334)
-					(end 2.54 -2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 4.572) (xy -1.524 4.572) (xy -1.524 -2.032) (xy -0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 -2.032) (xy 1.524 -2.032) (xy 1.524 4.572) (xy 0.508 4.572)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "I/O1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "I/O2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "I/O2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "I/O1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -12996,6 +12996,49 @@
 		)
 		(uuid "1eee664e-1e65-464f-bf82-fede12a4eb65")
 	)
+	(text "Active low, internal pull-ups"
+		(exclude_from_sim no)
+		(at 182.88 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "320f8baf-65dc-4ac6-8c1f-69f3bc823766")
+	)
+	(text "Internal default\n10% termination threshold"
+		(exclude_from_sim no)
+		(at 95.758 47.244 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify right)
+		)
+		(uuid "391ff1fc-f48a-463e-bbe7-a37ef4520f1e")
+	)
+	(text "DAC is I2S master (22.5792 MHz crystal)\n44.1kHz direct, 48/96/192kHz via DAC PLL\nI2C address 0x30"
+		(exclude_from_sim no)
+		(at 168.656 74.676 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left)
+		)
+		(uuid "3a074d1a-bcc5-4c58-96bd-0f66ecdb6417")
+	)
+	(text "ILIM can be left floating\nin USB500 mode"
+		(exclude_from_sim no)
+		(at 96.012 40.894 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify right)
+		)
+		(uuid "4a7abbd0-42ce-4c02-b223-588a31ce7940")
+	)
 	(text "VBAT\nDecoupling"
 		(exclude_from_sim no)
 		(at 386.08 57.404 0)
@@ -13046,6 +13089,16 @@
 		)
 		(uuid "d4a611ea-b127-46cb-8fc7-892035149b01")
 	)
+	(text "1S LiPo with\nprotection board"
+		(exclude_from_sim no)
+		(at 62.23 71.882 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+		)
+		(uuid "df51fe36-a12d-423f-a286-773e3587e018")
+	)
 	(text "VCC -> 2V1 -> 1V8"
 		(exclude_from_sim no)
 		(at 81.28 180.34 0)
@@ -13065,6 +13118,17 @@
 			)
 		)
 		(uuid "e4f8cc32-e010-491a-951c-99e0363181e5")
+	)
+	(text "VCC: charger output\n3V3: always on (MCU, SD, OLED)\n2V1: off until DAC_EN high\n1V8_AUDIO/CP/DIG: separate LDOs to isolate noise"
+		(exclude_from_sim no)
+		(at 20.32 109.22 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "e6887d5a-4360-42df-b9fb-8b4bd6780f3e")
 	)
 	(text "VDDA\nDecoupling"
 		(exclude_from_sim no)
@@ -13444,12 +13508,6 @@
 		(uuid "5397c4b0-b41e-4adc-ac84-6dfdd1e8bbf1")
 	)
 	(junction
-		(at 269.24 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "53c7a11b-4b34-41d5-924b-f21e5916d9db")
-	)
-	(junction
 		(at 142.24 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13678,6 +13736,12 @@
 		(uuid "c3ab4f6c-3240-4c50-ad09-c3fefe3643e6")
 	)
 	(junction
+		(at 269.24 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c424230e-709a-4d27-bc42-f45e2205a9ef")
+	)
+	(junction
 		(at 266.7 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13854,24 +13918,12 @@
 		(uuid "30cca2ef-c716-4277-aba4-837a86683ad5")
 	)
 	(no_connect
-		(at 119.38 45.72)
-		(uuid "395e7a15-cd42-49b1-8844-22752d2a0a94")
-	)
-	(no_connect
 		(at 193.04 124.46)
 		(uuid "42134873-de70-4169-a07b-1fefd2ae9393")
 	)
 	(no_connect
 		(at 327.66 104.14)
 		(uuid "44b1e499-29fa-4d35-a582-c336120072dc")
-	)
-	(no_connect
-		(at 119.38 40.64)
-		(uuid "49acce4b-9ffe-437d-b3ab-c3fa56f50434")
-	)
-	(no_connect
-		(at 363.22 124.46)
-		(uuid "5382c88e-2b0d-4fde-bb35-a82d850b6721")
 	)
 	(no_connect
 		(at 327.66 55.88)
@@ -13944,10 +13996,6 @@
 	(no_connect
 		(at 327.66 109.22)
 		(uuid "ed0bc042-c46c-417e-a7aa-ceccb33835c6")
-	)
-	(no_connect
-		(at 363.22 127)
-		(uuid "f938bab3-06e6-4d9d-9837-c40167ede77c")
 	)
 	(no_connect
 		(at 193.04 127)
@@ -14310,16 +14358,6 @@
 			(type default)
 		)
 		(uuid "130bfab1-a73c-442e-965d-ba7120cc07a1")
-	)
-	(wire
-		(pts
-			(xy 269.24 48.26) (xy 269.24 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "139e02da-e33c-46e4-9047-b28caec33c00")
 	)
 	(wire
 		(pts
@@ -15133,6 +15171,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 45.72) (xy 127 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cbf44f8-9df1-4189-a4e9-07981aa262a3")
+	)
+	(wire
+		(pts
 			(xy 314.96 38.1) (xy 304.8 38.1)
 		)
 		(stroke
@@ -15353,16 +15401,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 38.1) (xy 269.24 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "591f8118-1935-405a-b01b-3c6e8c5cdcae")
-	)
-	(wire
-		(pts
 			(xy 91.44 251.46) (xy 91.44 246.38)
 		)
 		(stroke
@@ -15400,6 +15438,16 @@
 			(type default)
 		)
 		(uuid "5be2703e-3a23-4bcf-a218-e2120ceb83ab")
+	)
+	(wire
+		(pts
+			(xy 269.24 38.1) (xy 269.24 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5be92b6e-11d4-4c77-b928-311541144188")
 	)
 	(wire
 		(pts
@@ -16350,6 +16398,16 @@
 			(type default)
 		)
 		(uuid "904eb370-4ee2-436d-a035-d46a5c6d31d8")
+	)
+	(wire
+		(pts
+			(xy 269.24 45.72) (xy 269.24 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "907a4b42-a27c-4281-924f-8ab1f37a8c7b")
 	)
 	(wire
 		(pts
@@ -17813,6 +17871,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 127) (xy 373.38 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8ab41a5-25fe-43a1-ba3a-eb1a819dfcc1")
+	)
+	(wire
+		(pts
 			(xy 139.7 170.18) (xy 139.7 172.72)
 		)
 		(stroke
@@ -17860,6 +17928,16 @@
 			(type default)
 		)
 		(uuid "db8abcaa-8b31-4136-a18b-7085bbc53cb3")
+	)
+	(wire
+		(pts
+			(xy 363.22 124.46) (xy 373.38 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcee7cc9-8ce9-4630-89fb-446b375a8efa")
 	)
 	(wire
 		(pts
@@ -18310,6 +18388,16 @@
 			(type default)
 		)
 		(uuid "f0b0b743-2846-4459-974d-09f1c37ff5f1")
+	)
+	(wire
+		(pts
+			(xy 119.38 40.64) (xy 127 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0d04c50-0f75-499e-8287-030efa791962")
 	)
 	(wire
 		(pts
@@ -18831,6 +18919,16 @@
 		)
 		(uuid "34e8b255-0b0f-45b2-9206-19f787b16b9e")
 	)
+	(label "PGOOD"
+		(at 127 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "37011ca3-7426-477c-a0b4-d2e521f7f0d6")
+	)
 	(label "OLED_RST"
 		(at 81.28 256.54 0)
 		(effects
@@ -19171,6 +19269,16 @@
 		)
 		(uuid "8044ac80-309d-4ae7-bc38-756ad52d6aab")
 	)
+	(label "PGOOD"
+		(at 373.38 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "85dd039c-a0f1-4d37-9648-d4a783de0ee6")
+	)
 	(label "OLED_DC"
 		(at 373.38 60.96 180)
 		(effects
@@ -19441,6 +19549,16 @@
 		)
 		(uuid "c9d2d52b-b6cb-46af-814b-b18628cf3765")
 	)
+	(label "CHG"
+		(at 373.38 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cbe720a1-6939-4c63-9a61-b4299050325b")
+	)
 	(label "SD_D2"
 		(at 335.28 215.9 0)
 		(effects
@@ -19490,6 +19608,16 @@
 			(justify left bottom)
 		)
 		(uuid "d8eb6167-2501-4f24-8ec9-f62a48dab19e")
+	)
+	(label "CHG"
+		(at 127 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "df6397a0-5820-4292-9fef-914793f0a20a")
 	)
 	(label "BTN_NEXT"
 		(at 317.5 73.66 0)
@@ -19603,7 +19731,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "001c1a03-3a6d-4b8b-8062-4b866bf2fdae")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR063"
 			(at 195.58 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -19663,7 +19791,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR054")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -19980,7 +20108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02a01fca-3023-473b-b9bb-f4812d631a2c")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR090"
 			(at 287.02 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -20040,7 +20168,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR080")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -20057,7 +20185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "032c9d53-488d-4dbb-83cb-88c0f013a43b")
-		(property "Reference" "C24"
+		(property "Reference" "C25"
 			(at 188.214 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20154,7 +20282,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C24")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -20171,7 +20299,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03f89b99-ff18-4796-812b-226632e53613")
-		(property "Reference" "C12"
+		(property "Reference" "C11"
 			(at 80.01 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20268,7 +20396,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C12")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -20286,7 +20414,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06838078-010b-480a-b260-cd7d493bb3c6")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR0109"
 			(at 393.7 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -20346,7 +20474,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR099")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -20363,7 +20491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06f7fda9-1b0b-45a0-8506-6fdc1cb09032")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR077"
 			(at 256.54 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -20423,7 +20551,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0112")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -20441,7 +20569,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08959292-00c1-4c77-a7a4-b63cd4b99ec7")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR053"
 			(at 180.34 127 0)
 			(hide yes)
 			(show_name no)
@@ -20501,7 +20629,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR045")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -20648,7 +20776,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0cd4204d-5e78-4fe1-8717-eeee922f5330")
-		(property "Reference" "C31"
+		(property "Reference" "C32"
 			(at 243.586 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20743,7 +20871,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C31")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -20761,7 +20889,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e8fa428-1741-4261-a4e9-1c5b334ae646")
-		(property "Reference" "C51"
+		(property "Reference" "C52"
 			(at 317.5 32.3912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20858,7 +20986,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C51")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -20875,7 +21003,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f2a81c6-1a53-4f4d-9bc8-e3338ceec32f")
-		(property "Reference" "R5"
+		(property "Reference" "R6"
 			(at 86.36 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20970,7 +21098,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R5")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -20988,7 +21116,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11cffb15-6a64-4d5b-9e3f-120b8cc847d0")
-		(property "Reference" "R7"
+		(property "Reference" "R8"
 			(at 119.38 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21085,7 +21213,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R7")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -21103,7 +21231,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12120e72-2016-4d00-a5b0-0ed6c87e6f0a")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR091"
 			(at 287.02 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -21163,7 +21291,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR081")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -21295,7 +21423,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "159c90f1-f278-4f40-8a68-bfb38f61552f")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR082"
 			(at 269.24 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -21355,7 +21483,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR072")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -21373,7 +21501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "163a4fb8-c2b7-425a-9342-0d7bffb183a8")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR0107"
 			(at 370.84 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -21433,7 +21561,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR097")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -21450,7 +21578,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18728a51-ed91-4514-80c3-82217925070d")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR028"
 			(at 99.06 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -21510,7 +21638,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR024")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -21528,7 +21656,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1aad80cf-bccd-45ff-af66-c23e5ffde735")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR0110"
 			(at 393.7 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -21588,7 +21716,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0100")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -21606,7 +21734,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1aebc876-d181-41a1-a155-e8bfd472c395")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 71.12 186.6899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21703,7 +21831,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -21721,7 +21849,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b4d01e3-8a6a-4eaf-a5f8-1076ad57804d")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR011"
 			(at 55.88 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21781,7 +21909,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0110")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -21799,7 +21927,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1bfba4ac-4322-49d5-ac3a-01e2b57cd3da")
-		(property "Reference" "C37"
+		(property "Reference" "C38"
 			(at 259.08 217.8112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21896,7 +22024,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C37")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -21914,7 +22042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1fafb843-51b4-4e62-8acc-43acdebed24b")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR03"
 			(at 25.4 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -21974,7 +22102,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0108")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -21991,7 +22119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "204f7cb0-07fd-494d-b393-f1d2f797ee9b")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR047"
 			(at 147.32 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -22051,7 +22179,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR039")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -22069,7 +22197,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2073302b-af76-4f89-b264-313e8de16d19")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR049"
 			(at 172.72 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -22129,7 +22257,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0103")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -22147,7 +22275,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23c926d5-7f62-4fa5-8032-91a0ba895192")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR010"
 			(at 53.34 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22207,7 +22335,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR07")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -22225,7 +22353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23e68cb4-70cd-447c-822a-7d7354693df4")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR066"
 			(at 215.9 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -22285,7 +22413,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR057")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -22303,7 +22431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24066c61-9714-4db4-a4ab-e11086f1d81c")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR0108"
 			(at 393.7 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -22363,7 +22491,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR098")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -22380,7 +22508,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24853aee-7f03-48a2-a50e-43dd93029e5c")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR014"
 			(at 60.96 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -22440,7 +22568,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR010")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -22575,7 +22703,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "269f22ab-f88b-4f2e-b411-328425f785a3")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR065"
 			(at 215.9 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -22635,7 +22763,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR056")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -22652,7 +22780,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26d47ac0-dfb3-401a-8f45-cc6c8bdc1a65")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR021"
 			(at 76.2 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -22712,7 +22840,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR014")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -22729,7 +22857,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28a16c17-d9df-49d9-8583-8f441cf4abc6")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR060"
 			(at 193.04 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -22789,7 +22917,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR051")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -22807,7 +22935,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2919368e-8e85-4e06-ad9c-3184d007ffc8")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR069"
 			(at 231.14 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -22867,7 +22995,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR060")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -22962,7 +23090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a88b339-9c3c-4caa-9196-fecebbe9bb3c")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR046"
 			(at 147.32 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -23022,7 +23150,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR038")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -23039,7 +23167,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ab10873-1003-41cd-b88b-126976562fd5")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR085"
 			(at 274.32 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -23099,7 +23227,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR075")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -23231,7 +23359,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ec5fb84-f85f-4eb5-825c-94dcba5c3d07")
-		(property "Reference" "C43"
+		(property "Reference" "C44"
 			(at 279.4 217.8112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23328,7 +23456,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C43")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -23345,7 +23473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2edcba36-ae11-4ca5-adcb-77059e36fe88")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR048"
 			(at 172.72 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -23405,7 +23533,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR041")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -23423,7 +23551,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f037ed9-d8f1-44ed-af4a-401e362c62c1")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR068"
 			(at 215.9 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -23483,7 +23611,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR059")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -23500,7 +23628,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f34c19d-35f3-4bc1-a102-c4cb4a54cdbe")
-		(property "Reference" "C32"
+		(property "Reference" "C33"
 			(at 243.586 132.588 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23595,7 +23723,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C32")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -23613,7 +23741,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30b00dd3-73ea-4f2f-bdca-f1e2c5918ad3")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR0106"
 			(at 345.44 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -23673,7 +23801,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR096")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -23691,7 +23819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "310f47ad-a157-4cb9-8bc1-b60fd31daf55")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR022"
 			(at 76.2 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -23751,7 +23879,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR015")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -23769,7 +23897,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33130b73-fc8b-4ff9-8eed-ab19f7985ca6")
-		(property "Reference" "C55"
+		(property "Reference" "C56"
 			(at 396.24 32.3912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23866,7 +23994,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C55")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -23883,7 +24011,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34c8b34b-6d8d-453f-b694-2c639f40eac3")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR097"
 			(at 307.34 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -23943,7 +24071,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR087")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -23960,7 +24088,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "354d7291-9b66-4f4f-b7a7-d5be8fc23e50")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR09"
 			(at 53.34 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -24020,7 +24148,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0114")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -24038,7 +24166,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35704680-e247-4a75-9ae4-72852e8310a3")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR0104"
 			(at 342.9 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -24098,7 +24226,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR094")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -24116,7 +24244,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a670677-a293-4cff-8e9f-fa0f492e30dd")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR0105"
 			(at 345.44 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -24176,7 +24304,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR095")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -24193,7 +24321,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a91da28-e5e7-4cb4-b256-a7b0a603d5d8")
-		(property "Reference" "C54"
+		(property "Reference" "C55"
 			(at 318.77 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24290,7 +24418,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C54")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -24307,7 +24435,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c43bd44-dfc5-4904-87d1-bb3d70c3172d")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR039"
 			(at 139.7 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -24367,7 +24495,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR035")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -24385,7 +24513,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c76c472-c91e-4f2e-a1d4-0c642767d01d")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0112"
 			(at 396.24 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -24445,7 +24573,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0102")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -24462,7 +24590,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4145bab6-e5c7-4fbd-bc47-f85ee84a9667")
-		(property "Reference" "C26"
+		(property "Reference" "C27"
 			(at 184.912 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24559,7 +24687,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C26")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -24700,7 +24828,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "41c8d970-9457-4ea6-96e4-2f1248f1666f")
-		(property "Reference" "C39"
+		(property "Reference" "C40"
 			(at 263.906 127.508 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24795,7 +24923,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C39")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -24812,7 +24940,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "444de816-1d1d-40f2-a493-2c65902f2e1c")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR088"
 			(at 276.86 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -24872,7 +25000,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR078")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -25004,7 +25132,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "474ca42c-6f0c-4ed5-8d86-c59b279f83ec")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR061"
 			(at 195.58 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -25064,7 +25192,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR052")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -25082,7 +25210,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a82d07e-df86-4f8c-b742-d20a1737ce09")
-		(property "Reference" "R12"
+		(property "Reference" "R10"
 			(at 144.78 67.3099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25179,7 +25307,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R12")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -25197,7 +25325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e569c8d-657f-4f5d-9319-ff682aac3815")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 68.58 175.895 0)
 			(hide yes)
 			(show_name no)
@@ -25257,7 +25385,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -25275,7 +25403,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "525bde2a-bb83-4c18-91e2-755a522c9456")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 71.12 196.8499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25372,7 +25500,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -25389,7 +25517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52b4e907-1179-424c-b837-e8ed0896eccf")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR059"
 			(at 190.5 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -25449,7 +25577,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR050")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -25467,7 +25595,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52dbe613-e95e-4943-aa52-aacfc96c0f7d")
-		(property "Reference" "C27"
+		(property "Reference" "C28"
 			(at 195.58 217.8112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25564,7 +25692,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C27")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -25582,7 +25710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53c5fcb8-6489-40df-8308-42ea8805e4c4")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR05"
 			(at 38.1 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -25642,7 +25770,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR04")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -25659,7 +25787,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53db7e3b-c70b-4500-9123-66e596d9fca8")
-		(property "Reference" "R13"
+		(property "Reference" "R11"
 			(at 135.89 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25756,7 +25884,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R13")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -25774,7 +25902,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5507f8d6-542f-4771-86a5-e90278be8d43")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR026"
 			(at 88.9 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -25834,7 +25962,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR020")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -25852,7 +25980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55a605b3-3e82-445c-a5e6-edbc4c15a551")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR057"
 			(at 185.42 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -25912,7 +26040,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR049")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -25930,7 +26058,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55f88ec3-8474-4548-820d-8cb69951b515")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR050"
 			(at 172.72 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -25990,7 +26118,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR042")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -26007,7 +26135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59717a4b-6a4c-41b3-b590-d9ef479a8810")
-		(property "Reference" "C34"
+		(property "Reference" "C35"
 			(at 243.586 147.828 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26102,7 +26230,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C34")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -26120,7 +26248,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59791c75-9d30-4d33-a739-04a589a1b3e6")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR081"
 			(at 266.7 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -26180,7 +26308,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR073")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -26197,7 +26325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a50ac1b-efcd-40a0-acce-65174efff732")
-		(property "Reference" "C29"
+		(property "Reference" "C30"
 			(at 244.094 92.456 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26292,7 +26420,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C29")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -26543,7 +26671,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d7ad6c6-7720-47a5-bd2b-294a37bef65e")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR019"
 			(at 76.2 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -26603,7 +26731,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR017")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -26621,7 +26749,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ecb3d44-f188-4498-9877-2329e50623cb")
-		(property "Reference" "C28"
+		(property "Reference" "C29"
 			(at 205.74 217.8112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26718,7 +26846,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C28")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -26736,7 +26864,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ed673d1-a7c4-4ceb-adb3-8c178ba31edd")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR074"
 			(at 243.84 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -26796,7 +26924,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR065")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -26814,7 +26942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f48b4e1-0807-4105-a246-026be12f27fe")
-		(property "Reference" "C21"
+		(property "Reference" "C22"
 			(at 175.26 217.8112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26911,7 +27039,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C21")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -26929,7 +27057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fab85b9-1564-47f4-8396-4e69e6816145")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR070"
 			(at 231.14 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -26989,7 +27117,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR061")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -27007,7 +27135,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fe18e8e-542b-4c1f-b86d-85a384376e71")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR07"
 			(at 45.72 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -27067,7 +27195,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR06")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -27085,7 +27213,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "608fdb77-427c-4619-a4b7-d3e3ea0085d8")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR058"
 			(at 187.96 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -27145,7 +27273,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0104")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -27163,7 +27291,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "633f6f84-0611-44de-8e81-35294b8cfd15")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR041"
 			(at 142.24 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -27223,7 +27351,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0106")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -27240,7 +27368,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "644be7bd-af6d-4bbb-9fa3-3f4d5774bceb")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 182.88 190.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27337,7 +27465,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -27355,7 +27483,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6652e076-be6c-419d-9e6e-50513c4e8209")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR016"
 			(at 68.58 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -27415,7 +27543,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR012")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -27433,7 +27561,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6681cfc5-07cd-4a78-abc7-04ac2217635a")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR096"
 			(at 294.64 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -27493,7 +27621,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR086")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -27510,7 +27638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "672f9cf6-2a74-4f28-8776-82e06f609759")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR027"
 			(at 99.06 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -27570,7 +27698,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR023")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -27588,7 +27716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68c4f47e-7a01-412c-9819-4f999e2f97bc")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR079"
 			(at 261.62 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -27648,7 +27776,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR070")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -27665,7 +27793,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68e73479-79e6-4e44-a35d-fc9736a923dd")
-		(property "Reference" "C11"
+		(property "Reference" "C12"
 			(at 85.852 266.446 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27760,7 +27888,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C11")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -27778,7 +27906,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a9bf7aa-e846-4791-ac94-c0b902b550ef")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR087"
 			(at 276.86 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -27838,7 +27966,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR077")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -27970,7 +28098,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ca924fe-9812-4dec-a140-d6812e3df356")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR040"
 			(at 139.7 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -28030,7 +28158,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR036")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -28162,7 +28290,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f2027e1-849d-4178-9103-bf8bf5c8de42")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR043"
 			(at 144.78 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -28222,7 +28350,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR040")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -28354,7 +28482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "720f0b4a-7274-445b-b283-49b31e92e7b8")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR018"
 			(at 76.2 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -28414,7 +28542,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR016")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -28550,7 +28678,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "726007c8-6984-48da-92c0-50a5e9b1e39c")
-		(property "Reference" "C56"
+		(property "Reference" "C57"
 			(at 396.24 56.5212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28647,7 +28775,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C56")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -28664,7 +28792,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74427724-818e-4add-a0e2-fac3768825f8")
-		(property "Reference" "R6"
+		(property "Reference" "R7"
 			(at 88.9 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28759,7 +28887,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R6")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -28776,7 +28904,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7469d72c-15bb-4f7a-b334-fd2f92a938e6")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR084"
 			(at 271.78 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -28836,7 +28964,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0113")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -29055,7 +29183,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7699c409-73fe-44b7-a7f9-acdfd24889bb")
-		(property "Reference" "C25"
+		(property "Reference" "C26"
 			(at 189.738 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29152,7 +29280,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C25")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -29314,7 +29442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b8165d3-0f6e-4f4c-9c02-01ba0b530739")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 53.34 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29409,7 +29537,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -29426,7 +29554,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c7b37f5-24c5-4ec0-9f27-47aefeae8905")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR045"
 			(at 147.32 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -29486,7 +29614,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR037")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -29503,7 +29631,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7cbb2319-6f2e-4411-888c-6bfc8305888b")
-		(property "Reference" "C36"
+		(property "Reference" "C37"
 			(at 252.476 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29598,7 +29726,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C36")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -29615,7 +29743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d5cb213-e723-4160-a3eb-25ce7d0dfc57")
-		(property "Reference" "C33"
+		(property "Reference" "C34"
 			(at 243.586 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29710,7 +29838,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C33")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -29841,7 +29969,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e07fa84-0880-4900-9398-b47b15044e09")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR056"
 			(at 185.42 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -29901,7 +30029,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR048")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -29919,7 +30047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e7aa854-c353-4380-9c44-a27b29c447dc")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR093"
 			(at 294.64 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -29979,7 +30107,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR083")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -30117,7 +30245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fb31a10-b399-48b1-a6e7-52a3920f9a20")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR078"
 			(at 261.62 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -30177,7 +30305,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR069")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -30319,7 +30447,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "812da861-8f34-4396-a925-871c2ab346d7")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR0102"
 			(at 340.36 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -30379,7 +30507,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR092")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -30397,7 +30525,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8385bd92-b7b9-4cf9-8afc-bef0c34a51b5")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR095"
 			(at 294.64 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -30457,7 +30585,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR085")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -30899,7 +31027,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8992b852-379c-414e-9359-22c23af25dee")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0111"
 			(at 393.7 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -30959,7 +31087,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0101")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -30977,7 +31105,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ccebeb5-7357-467a-95d9-b2c0b5d1497c")
-		(property "Reference" "R14"
+		(property "Reference" "R1"
 			(at 27.94 207.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31041,7 +31169,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R14")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -31059,7 +31187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94d3d055-9a8b-45f6-b479-513e5f8effac")
-		(property "Reference" "C41"
+		(property "Reference" "C42"
 			(at 269.24 217.8112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31156,7 +31284,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C41")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -31174,7 +31302,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95207312-3707-4091-b18f-39fa5502ed47")
-		(property "Reference" "C45"
+		(property "Reference" "C46"
 			(at 297.18 32.3912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31271,7 +31399,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C45")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -31289,7 +31417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9637bd19-85d3-4c76-93ab-23ce075f3d5a")
-		(property "Reference" "C44"
+		(property "Reference" "C45"
 			(at 289.56 217.8112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31386,7 +31514,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C44")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -31633,7 +31761,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9724521f-4626-4404-bd3f-ba52b2212eef")
-		(property "Reference" "C30"
+		(property "Reference" "C31"
 			(at 238.76 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31728,7 +31856,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C30")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -31746,7 +31874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98f7a693-bb58-493e-bb39-9e95b81d1dd7")
-		(property "Reference" "C50"
+		(property "Reference" "C51"
 			(at 309.88 222.8912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31843,7 +31971,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C50")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -31861,7 +31989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a2c6068-f88d-41f5-a8b8-52090edb5f04")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR035"
 			(at 127 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -31921,7 +32049,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR030")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -31938,7 +32066,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a4ceb40-94b5-41e3-8865-8773fd989dcf")
-		(property "Reference" "C38"
+		(property "Reference" "C39"
 			(at 260.096 102.108 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32033,7 +32161,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C38")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -32051,7 +32179,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f03f710-6471-45ba-9321-a77f518d1cff")
-		(property "Reference" "C49"
+		(property "Reference" "C50"
 			(at 307.34 62.8712 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32148,7 +32276,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C49")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -32166,7 +32294,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0d18075-d58d-49c6-95ea-fe1569f0154d")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR064"
 			(at 215.9 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -32226,7 +32354,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR055")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -32244,7 +32372,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a10aa7c6-7a6f-44e5-973f-ed007ec4b950")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR0100"
 			(at 325.12 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -32304,7 +32432,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR090")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -32321,7 +32449,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a16a7c6c-d55f-4d6c-9c56-f0887d641b5c")
-		(property "Reference" "C42"
+		(property "Reference" "C43"
 			(at 272.288 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32418,7 +32546,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C42")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -32435,7 +32563,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a27c2a9d-c4e8-44a5-9738-1aa2ea3e29cb")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR0101"
 			(at 332.74 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -32495,7 +32623,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR091")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -32513,7 +32641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a413d206-c0ef-4580-a978-a1f9d758c967")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR012"
 			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -32573,7 +32701,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR08")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -32591,7 +32719,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4b967e5-2c57-41a0-871e-6fe924401f0b")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR017"
 			(at 71.12 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -32651,7 +32779,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR013")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -32669,7 +32797,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a66ae3e2-1f3c-4e54-9f59-9070465f7745")
-		(property "Reference" "C23"
+		(property "Reference" "C24"
 			(at 185.42 217.8112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32766,7 +32894,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C23")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -32784,7 +32912,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a71e6c8d-49a8-44bc-901e-7071f0cc8942")
-		(property "Reference" "C53"
+		(property "Reference" "C54"
 			(at 327.66 32.3912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32881,7 +33009,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C53")
+					(reference "C54")
 					(unit 1)
 				)
 			)
@@ -33017,7 +33145,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abdb4a8c-8625-4325-89b1-13ed767ff7d6")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR0103"
 			(at 340.36 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -33077,7 +33205,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR093")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -33095,7 +33223,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac345e42-5b98-4b70-95ae-30fb4260d149")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR030"
 			(at 109.22 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -33155,7 +33283,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR026")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -33172,7 +33300,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ad51bde3-ad6f-44d8-84b4-0a0a3b90bbcc")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR029"
 			(at 99.06 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -33232,7 +33360,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR025")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -33250,7 +33378,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae29e6f9-2366-4609-85cb-82e37704e732")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR020"
 			(at 76.2 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -33310,7 +33438,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR018")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -33328,7 +33456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "af3c2463-4cd1-4270-915f-bf1a9deb9024")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR092"
 			(at 294.64 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -33388,7 +33516,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR082")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -33550,7 +33678,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2671701-14db-4ab3-a264-32689823b019")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR080"
 			(at 264.16 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -33610,7 +33738,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR071")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -33628,7 +33756,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b28043c2-71ad-4de4-966c-ebba89767507")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR025"
 			(at 86.36 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -33688,7 +33816,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR022")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -33706,7 +33834,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b567431c-cd89-45d0-b3ff-c674858381e4")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR076"
 			(at 254 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -33766,7 +33894,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR068")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -33784,7 +33912,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b772eaed-5c1d-43dc-9440-5c265947b0de")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR04"
 			(at 30.48 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -33844,7 +33972,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR03")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -33976,7 +34104,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b87cc4b0-ac5b-41b5-ad4f-5a3037339684")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 175.26 184.1499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34040,7 +34168,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -34058,7 +34186,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba3a3ab5-94c6-492b-9cb6-a6cc658e04cb")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR089"
 			(at 281.94 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -34118,7 +34246,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR079")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -34136,7 +34264,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb23f445-d8e9-4f6e-a760-dba939bf4d03")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR036"
 			(at 129.54 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -34196,7 +34324,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR032")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -34214,7 +34342,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bba31f7c-b3c0-49c3-88ea-4a80f0856f9e")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR054"
 			(at 185.42 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -34274,7 +34402,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR046")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -34291,7 +34419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd1f2d2c-7cb9-4056-ab00-36605add113c")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 81.28 56.515 0)
 			(hide yes)
 			(show_name no)
@@ -34351,7 +34479,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -34541,7 +34669,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "beba35da-690a-4675-aefe-622215aba637")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR075"
 			(at 243.84 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -34601,7 +34729,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR066")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -34619,7 +34747,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c14afcb9-b8f3-47e3-9352-ec25d440c6d7")
-		(property "Reference" "R9"
+		(property "Reference" "R14"
 			(at 312.42 135.8899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34716,7 +34844,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R9")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -34961,7 +35089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c32d791a-c600-46a0-862f-31fad62340b3")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR037"
 			(at 134.62 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -35021,7 +35149,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR033")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -35039,7 +35167,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c821f617-485c-43cd-ab0f-d9f19eb0d820")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR099"
 			(at 309.88 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -35099,7 +35227,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR089")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -35117,7 +35245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c85c48b0-e354-48c8-b2e0-65af0e1be4b3")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR015"
 			(at 68.58 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -35177,7 +35305,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR011")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -35194,7 +35322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9909806-168d-4201-bd36-17158b47b69a")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR086"
 			(at 274.32 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -35254,7 +35382,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR076")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -35272,7 +35400,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c99da0d2-d898-4100-8097-4725dad266e8")
-		(property "Reference" "C57"
+		(property "Reference" "C21"
 			(at 149.86 78.1112 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35369,7 +35497,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C57")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -35387,7 +35515,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc7b4368-6a26-44ca-89dd-d871a54b0858")
-		(property "Reference" "C48"
+		(property "Reference" "C49"
 			(at 307.34 32.3912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35484,7 +35612,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C48")
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -35502,7 +35630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cde97916-a33e-454e-a2d9-efd101c0feaf")
-		(property "Reference" "R8"
+		(property "Reference" "R9"
 			(at 119.38 146.0499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35566,7 +35694,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R8")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -35583,7 +35711,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce4b5625-64b9-4b71-9495-bca745d306b2")
-		(property "Reference" "D3"
+		(property "Reference" "D1"
 			(at 55.88 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35692,7 +35820,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "D3")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -35825,7 +35953,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d17d15c4-cf6a-4625-a209-45aefb395963")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR023"
 			(at 81.28 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -35885,7 +36013,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR019")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -35903,7 +36031,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d283e81d-c6a7-4d93-927d-4769da6b6d4c")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR098"
 			(at 307.34 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -35963,7 +36091,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR088")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -35980,7 +36108,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d295ab22-6af7-4edf-a957-75928662acb4")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR072"
 			(at 241.3 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -36040,7 +36168,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR063")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -36058,7 +36186,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3da647a-37f2-4693-85b3-85e8c7f0412a")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR06"
 			(at 45.72 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -36118,7 +36246,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR05")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -36251,7 +36379,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5001e85-d738-45ad-91b8-0d1c63f37657")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR055"
 			(at 185.42 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -36311,7 +36439,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR047")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -36586,7 +36714,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8e75e32-5d6a-4aa3-9c52-5bbc2a68241a")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR044"
 			(at 147.32 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -36646,7 +36774,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0107")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -36664,7 +36792,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da09b42e-efc1-41e3-9b70-93808d09d3c0")
-		(property "Reference" "C47"
+		(property "Reference" "C48"
 			(at 297.18 136.5312 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36761,7 +36889,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C47")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -36900,7 +37028,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcc9abb7-a3ec-4e6c-bfc4-59579e07b377")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR094"
 			(at 294.64 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -36960,7 +37088,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR084")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -37090,7 +37218,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df72f546-47f1-4ffa-ba07-16c176e07726")
-		(property "Reference" "C52"
+		(property "Reference" "C53"
 			(at 320.04 222.8912 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37187,7 +37315,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C52")
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -37527,7 +37655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1437819-62cf-474d-a766-2b2e2f2d98a7")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR042"
 			(at 142.24 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -37587,7 +37715,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0105")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -37719,7 +37847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e224e751-11ed-493f-add3-17504b7dd6fc")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR038"
 			(at 139.7 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -37779,7 +37907,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR034")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -37796,7 +37924,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5060878-3451-4a75-ac2c-750159cfac18")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR032"
 			(at 119.38 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -37856,7 +37984,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR028")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -38276,7 +38404,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e77fdd4f-30cc-44b9-884e-067859afb9cf")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR073"
 			(at 243.84 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -38336,7 +38464,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR064")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -38477,7 +38605,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e87fb791-d85d-42ac-beb5-692f103e1c42")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR052"
 			(at 177.8 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -38537,7 +38665,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR044")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -38554,7 +38682,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e920f137-249d-4424-996f-4fcab994dc12")
-		(property "Reference" "C40"
+		(property "Reference" "C41"
 			(at 262.382 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38651,7 +38779,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C40")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -38668,7 +38796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea3fdf72-bb94-4822-b6f2-d90f86984931")
-		(property "Reference" "R2"
+		(property "Reference" "R3"
 			(at 53.34 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38763,7 +38891,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -38871,7 +38999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee20b1a2-b58f-4422-9f02-570383d918da")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR033"
 			(at 119.38 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -38931,7 +39059,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR029")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -39146,7 +39274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eec15c6e-ca11-4024-b550-01c6c3fdc9d7")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR067"
 			(at 215.9 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -39206,7 +39334,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR058")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -39223,7 +39351,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef9f3318-8db9-4af9-b1f4-296752cbe9a8")
-		(property "Reference" "C35"
+		(property "Reference" "C36"
 			(at 251.206 130.048 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39318,7 +39446,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C35")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -39336,7 +39464,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f02f337d-96ab-47e4-b431-8254ddeed834")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR062"
 			(at 195.58 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -39396,7 +39524,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR053")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -39413,7 +39541,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1c4ffcc-80de-4c75-a82d-91bb903a1a19")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR031"
 			(at 119.38 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -39473,7 +39601,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR027")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -39609,7 +39737,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4d82c03-59b9-4775-aa61-b3034977124a")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR013"
 			(at 55.88 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -39669,7 +39797,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR09")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -39686,7 +39814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f50aaf26-fe4e-4844-91db-4bef28cd6c78")
-		(property "Reference" "C22"
+		(property "Reference" "C23"
 			(at 172.212 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39783,7 +39911,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C22")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -40038,7 +40166,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f743a2a2-a092-49ad-80af-57dd5ccae423")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR08"
 			(at 53.34 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -40098,7 +40226,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0115")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -40116,7 +40244,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f761c21f-e039-4404-81ab-756fc3112fde")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR083"
 			(at 271.78 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -40176,7 +40304,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR074")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -40306,7 +40434,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f83cc985-73bf-4070-ac16-9b98c58aca1b")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR051"
 			(at 172.72 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -40366,7 +40494,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR043")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -40384,7 +40512,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8bc0035-79ba-47ab-bdb0-fb91c1f5e3c7")
-		(property "Reference" "C46"
+		(property "Reference" "C47"
 			(at 297.18 62.8712 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40481,7 +40609,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C46")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -40499,7 +40627,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa42cffd-055c-44fe-86f6-d6eec5e5b5e4")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR034"
 			(at 124.46 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -40559,7 +40687,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR031")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -40689,7 +40817,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff908fd8-8356-42ca-bf81-a1c73dc8bf42")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR024"
 			(at 86.36 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -40749,7 +40877,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR021")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -40767,7 +40895,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff9a9891-9627-4eaf-96e6-2a4d05e0dca9")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR071"
 			(at 231.14 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -40827,7 +40955,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR062")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
