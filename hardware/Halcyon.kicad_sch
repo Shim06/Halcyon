@@ -34624,7 +34624,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 246.38 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -39260,7 +39260,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 246.38 175.26 0)
 			(hide yes)
 			(show_name no)
