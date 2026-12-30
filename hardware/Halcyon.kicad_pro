@@ -541,7 +541,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Halcyon-pcb-layers.pdf",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
