@@ -10,38 +10,44 @@
 		(comment 4 "Shim Manaloto")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_01x06_Pin"
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 1.016)
+				(offset 0.762)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
-			(in_pos_files yes)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 7.62 0)
+			(property "Reference" "TP1"
+				(at 0 5.08 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "Conn_01x06_Pin"
-				(at 0 -10.16 0)
+			(property "Value" "TestPoint"
+				(at 1.2699 5.08 90)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
+			(property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -52,6 +58,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -62,7 +79,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x06, script generated"
+			(property "ki_keywords" "test point tp"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -73,17 +90,7 @@
 					)
 				)
 			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
+			(property "ki_fp_filters" "Pin* Test*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -94,160 +101,24 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
-			(symbol "Conn_01x06_Pin_1_1"
-				(rectangle
-					(start 0.8636 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 5.08) (xy 0.8636 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0.8636 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -5.08) (xy 0.8636 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -7.62) (xy 0.8636 -7.62)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "TestPoint_1_1"
 				(pin passive line
-					(at 5.08 5.08 180)
-					(length 3.81)
-					(name "Pin_1"
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -255,96 +126,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2290,178 +2071,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Halcyon:CL10C150JB8NNNC"
-			(pin_numbers
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 1.27 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "15pF 50V"
-				(at 3.302 -1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10C150JB8NNNC_15pF-150-5-50V_C1644.html"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "15pF (150) ±5% 50V"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "SAMSUNG(三星)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "CL10C150JB8NNNC"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C1644"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CL10C150JB8NNNC_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CL10C150JB8NNNC_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Halcyon:CL21B106KPQNNNE"
 			(pin_numbers
 				(hide yes)
@@ -4326,239 +3935,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Halcyon:HX-PH2.0-2AWB"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -2.54 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "HX-PH2.0-2AWB"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Halcyon:CONN-SMD_2P-P2.00_HX-PH2.0-2AWB"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C52016426.pdf"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "hanxia(韩下)"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "HX-PH2.0-2AWB"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C52016426"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HX-PH2.0-2AWB_0_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "HX-PH2.0-2AWB_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy -0.762 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.762 0.762)
-					(end -0.762 -0.762)
-					(stroke
-						(width -0.0001)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -5.08) (xy 2.54 -5.08) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Halcyon:MPZ1608S221ATA00"
 			(pin_numbers
 				(hide yes)
@@ -4591,7 +3967,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Halcyon:L0603"
+			(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4736,412 +4112,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Halcyon:MSK12C02G15-B"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at -7.62 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MSK12C02G15-B"
-				(at -2.54 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Halcyon:SW-SMD_MSK12C02G15-B"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C22435661.pdf"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "HanElectricity(瀚源)"
-				(at 0 -16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "MSK12C02G15-B"
-				(at 0 -19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C22435661"
-				(at 0 -21.59 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Slide Switches"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MSK12C02G15-B_0_1"
-				(polyline
-					(pts
-						(xy -7.62 3.81) (xy -7.62 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 2.03) (xy -7.62 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 1.27) (xy -7.87 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 1.27) (xy -7.37 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.32 1.27) (xy -3.05 1.27) (xy -3.05 0) (xy 1.78 0) (xy 1.78 1.27) (xy 3.3 1.27) (xy 3.3 -1.27)
-						(xy -4.57 -1.27) (xy -4.57 1.27) (xy -4.32 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 1.27) (xy -4.06 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.76 -2.79) (xy 0.76 -2.79)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.51 -3.05) (xy 0.51 -3.05)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.25 -3.3) (xy 0.25 -3.3)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 3.81) (xy 0 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 3.05) (xy -3.81 3.05) (xy -3.81 1.27) (xy -3.56 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.03) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy -0.25 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0.25 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 3.81) (xy 2.54 1.27) (xy 2.79 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.29 2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.082 0) (xy 4.062 0) (xy 4.06 -2.29) (xy 0 -2.29) (xy 0 -2.79)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -7.62 5.08 270)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9798,186 +8768,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Halcyon:TS342A2P-WZ"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TS342A2P-WZ"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Halcyon:SW-SMD_L4.0-W2.9-LS5.0"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_SHOU-HAN-TS342A2P-WZ_C557591.html"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "2P SMD SWITCH TACTILE SPST"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "SHOU HAN(首韩)"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "TS342A2P-WZ"
-				(at 0 -16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C557591"
-				(at 0 -19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Tactile Switches"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TS342A2P-WZ_0_1"
-				(circle
-					(center -2.03 0)
-					(radius 0.51)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.03 1.52) (xy -2.03 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.03 0)
-					(radius 0.51)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Halcyon:TXS0102DCUR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -10916,6 +9706,10 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
+			(jumper_pin_groups
+				("1" "6")
+				("3" "4")
+			)
 			(property "Reference" "D"
 				(at 5.08 -2.54 0)
 				(show_name no)
@@ -12146,6 +10940,596 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TestPoint_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at -2.54 2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "TestPoint:TestPoint_Pad_4.0x4.0mm"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_1_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TestPoint_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at -2.54 2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "TestPoint:TestPoint_Pad_4.0x4.0mm"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_2_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_2_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Halcyon:FCC0603N120J500CT"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 1.778 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "12pF 50V"
+				(at 3.556 -1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5137591.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "FOJAN(富捷)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "FCC0603N120J500CT"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C5137591"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FCC0603N120J500CT_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FCC0603N120J500CT_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+1V8"
 			(power global)
 			(pin_numbers
@@ -13092,7 +12476,7 @@
 		)
 		(uuid "1eee664e-1e65-464f-bf82-fede12a4eb65")
 	)
-	(text "Active low, internal pull-ups"
+	(text "Active low, pulled up by MCU"
 		(exclude_from_sim no)
 		(at 182.88 20.32 0)
 		(effects
@@ -13175,6 +12559,16 @@
 		)
 		(uuid "960d96ef-fa71-45f7-9d60-69df72c000e6")
 	)
+	(text "Voltage divider for checking battery capacity. \nHigh precision isn't required, \nsince the reading only drives \na 4-bar battery level indicator"
+		(exclude_from_sim no)
+		(at 144.78 91.44 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+		)
+		(uuid "bc947995-b19e-44d2-8180-62e6829252be")
+	)
 	(text "VDD Decoupling"
 		(exclude_from_sim no)
 		(at 309.88 24.638 0)
@@ -13187,7 +12581,7 @@
 	)
 	(text "1S LiPo with\nprotection board"
 		(exclude_from_sim no)
-		(at 62.23 71.882 0)
+		(at 63.5 66.04 0)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -13257,7 +12651,7 @@
 		)
 		(uuid "49a48f55-e67e-4a4d-865c-413119981987")
 	)
-	(text_box "Debug SWD Header"
+	(text_box "Debug SWD"
 		(exclude_from_sim no)
 		(at 287.02 157.48 0)
 		(size 116.84 40.64)
@@ -13460,12 +12854,6 @@
 		(uuid "131bd57e-b61a-4efb-a582-6a2858232f1e")
 	)
 	(junction
-		(at 76.2 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "14d254c7-c1d7-4bd9-904c-4b10e566219e")
-	)
-	(junction
 		(at 55.88 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13572,6 +12960,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "41c20080-a859-45e3-815e-d8148e7318d3")
+	)
+	(junction
+		(at 76.2 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "430bf475-3cf4-4926-a105-ff282d9cc180")
 	)
 	(junction
 		(at 76.2 33.02)
@@ -13718,12 +13112,6 @@
 		(uuid "8a21c504-d4b3-4327-8c4d-1aeecf9fbf64")
 	)
 	(junction
-		(at 187.96 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8be2b0a6-401f-423d-b64c-78f7a402ba93")
-	)
-	(junction
 		(at 342.9 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13736,10 +13124,10 @@
 		(uuid "8f98da78-6ce7-4c16-8744-43b16439e354")
 	)
 	(junction
-		(at 187.96 114.3)
+		(at 187.96 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8faadfcc-d2bb-4961-b870-748cea031f7e")
+		(uuid "92c91894-3a2d-44b3-99fb-741bf0ddad7a")
 	)
 	(junction
 		(at 261.62 137.16)
@@ -13752,6 +13140,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a338b087-85a2-4be5-b051-15aa96d6e4fd")
+	)
+	(junction
+		(at 187.96 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3461252-ee06-4300-9f13-292b162f2cb3")
 	)
 	(junction
 		(at 345.44 139.7)
@@ -13830,12 +13224,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c3ab4f6c-3240-4c50-ad09-c3fefe3643e6")
-	)
-	(junction
-		(at 269.24 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c424230e-709a-4d27-bc42-f45e2205a9ef")
 	)
 	(junction
 		(at 266.7 213.36)
@@ -14082,10 +13470,6 @@
 		(uuid "cebdb4ba-0bd3-4f3e-a792-922b9dcda3c8")
 	)
 	(no_connect
-		(at 264.16 40.64)
-		(uuid "cfb548e5-111c-4cb0-8a89-a4d848c2b046")
-	)
-	(no_connect
 		(at 327.66 76.2)
 		(uuid "d1920608-6b5f-4330-8a31-63d8987fdef7")
 	)
@@ -14100,6 +13484,10 @@
 	(no_connect
 		(at 327.66 109.22)
 		(uuid "ed0bc042-c46c-417e-a7aa-ceccb33835c6")
+	)
+	(no_connect
+		(at 327.66 86.36)
+		(uuid "f194de85-7bb1-48aa-8056-13935ff999e0")
 	)
 	(no_connect
 		(at 193.04 127)
@@ -14382,16 +13770,6 @@
 			(type default)
 		)
 		(uuid "0e8ef6fe-c7a8-448c-816a-b3ce0f805909")
-	)
-	(wire
-		(pts
-			(xy 254 38.1) (xy 254 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0eaaef9a-0c8a-4d68-aa31-9722090a01b8")
 	)
 	(wire
 		(pts
@@ -14785,6 +14163,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 190.5) (xy 256.54 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b8f3af9-6580-4e87-8efb-cf99c77afc2b")
+	)
+	(wire
+		(pts
 			(xy 172.72 213.36) (xy 172.72 210.82)
 		)
 		(stroke
@@ -14822,6 +14210,16 @@
 			(type default)
 		)
 		(uuid "2e100d45-5a11-417b-9521-67a2ea9994d3")
+	)
+	(wire
+		(pts
+			(xy 251.46 185.42) (xy 256.54 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f496021-e03d-4e17-8cf2-dd932a360494")
 	)
 	(wire
 		(pts
@@ -14945,6 +14343,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 71.12) (xy 76.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3701861f-a16e-4b2d-9872-7b8ccb7d730b")
+	)
+	(wire
+		(pts
 			(xy 58.42 83.82) (xy 63.5 83.82)
 		)
 		(stroke
@@ -15015,16 +14423,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 40.64) (xy 261.62 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b0e6598-9d39-4f38-9388-c3dcd3c89cb1")
-	)
-	(wire
-		(pts
 			(xy 147.32 185.42) (xy 147.32 187.96)
 		)
 		(stroke
@@ -15085,7 +14483,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 109.22) (xy 193.04 109.22)
+			(xy 184.15 109.22) (xy 187.96 109.22)
 		)
 		(stroke
 			(width 0)
@@ -15255,16 +14653,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 114.3) (xy 193.04 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b060ed2-0cd2-4daf-8966-11bf617f4915")
-	)
-	(wire
-		(pts
 			(xy 78.74 236.22) (xy 78.74 238.76)
 		)
 		(stroke
@@ -15415,16 +14803,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 109.22) (xy 187.96 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5370668c-671f-461c-bc8e-bf19859e1d98")
-	)
-	(wire
-		(pts
 			(xy 127 129.54) (xy 129.54 129.54)
 		)
 		(stroke
@@ -15432,16 +14810,6 @@
 			(type default)
 		)
 		(uuid "54c4b1d5-b4e9-4467-a2b6-30c63d23e8e6")
-	)
-	(wire
-		(pts
-			(xy 317.5 86.36) (xy 327.66 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55ad45ba-892a-47ed-972d-57ee1603d033")
 	)
 	(wire
 		(pts
@@ -15495,7 +14863,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 27.94) (xy 185.42 27.94)
+			(xy 175.26 33.02) (xy 185.42 33.02)
 		)
 		(stroke
 			(width 0)
@@ -15542,16 +14910,6 @@
 			(type default)
 		)
 		(uuid "5be2703e-3a23-4bcf-a218-e2120ceb83ab")
-	)
-	(wire
-		(pts
-			(xy 269.24 38.1) (xy 269.24 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5be92b6e-11d4-4c77-b928-311541144188")
 	)
 	(wire
 		(pts
@@ -15802,16 +15160,6 @@
 			(type default)
 		)
 		(uuid "67d95a8c-3016-4d88-8693-ac2e3a721603")
-	)
-	(wire
-		(pts
-			(xy 243.84 38.1) (xy 254 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68008115-722c-4a82-9f5f-87636bffe9a6")
 	)
 	(wire
 		(pts
@@ -16305,7 +15653,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 58.42) (xy 220.98 58.42)
+			(xy 251.46 50.8) (xy 261.62 50.8)
 		)
 		(stroke
 			(width 0)
@@ -16492,16 +15840,6 @@
 			(type default)
 		)
 		(uuid "904eb370-4ee2-436d-a035-d46a5c6d31d8")
-	)
-	(wire
-		(pts
-			(xy 269.24 45.72) (xy 269.24 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "907a4b42-a27c-4281-924f-8ab1f37a8c7b")
 	)
 	(wire
 		(pts
@@ -16805,16 +16143,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 182.88) (xy 93.98 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f9a8968-648f-4743-a26d-8c28df700f1b")
-	)
-	(wire
-		(pts
 			(xy 307.34 228.6) (xy 307.34 226.06)
 		)
 		(stroke
@@ -17035,16 +16363,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 190.5) (xy 256.54 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab300735-b795-4e2c-b761-3d230f42528d")
-	)
-	(wire
-		(pts
 			(xy 76.2 33.02) (xy 93.98 33.02)
 		)
 		(stroke
@@ -17175,7 +16493,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 27.94) (xy 220.98 27.94)
+			(xy 213.36 33.02) (xy 223.52 33.02)
 		)
 		(stroke
 			(width 0)
@@ -17395,16 +16713,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 38.1) (xy 269.24 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd284785-3bd9-4e09-b2a2-81da10c8ed87")
-	)
-	(wire
-		(pts
 			(xy 274.32 238.76) (xy 271.78 238.76)
 		)
 		(stroke
@@ -17455,7 +16763,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 43.18) (xy 185.42 43.18)
+			(xy 175.26 50.8) (xy 185.42 50.8)
 		)
 		(stroke
 			(width 0)
@@ -17465,7 +16773,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 43.18) (xy 220.98 43.18)
+			(xy 213.36 50.8) (xy 223.52 50.8)
 		)
 		(stroke
 			(width 0)
@@ -17535,7 +16843,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 182.88) (xy 81.28 182.88)
+			(xy 68.58 182.88) (xy 93.98 182.88)
 		)
 		(stroke
 			(width 0)
@@ -18025,16 +17333,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 185.42) (xy 256.54 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd457a8f-ac3f-47d8-b4b2-bceb9ab29b9d")
-	)
-	(wire
-		(pts
 			(xy 68.58 129.54) (xy 55.88 129.54)
 		)
 		(stroke
@@ -18335,7 +17633,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 58.42) (xy 185.42 58.42)
+			(xy 251.46 33.02) (xy 261.62 33.02)
 		)
 		(stroke
 			(width 0)
@@ -18362,6 +17660,16 @@
 			(type default)
 		)
 		(uuid "eb75a299-20df-4ba8-9e03-be9886b9921f")
+	)
+	(wire
+		(pts
+			(xy 73.66 68.58) (xy 76.2 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebcf7c29-57d9-43ad-92c8-c2f3a0bc01d1")
 	)
 	(wire
 		(pts
@@ -18512,6 +17820,16 @@
 			(type default)
 		)
 		(uuid "f4d00457-483d-41ff-ae39-a9c37b7fe447")
+	)
+	(wire
+		(pts
+			(xy 187.96 109.22) (xy 193.04 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4e77061-2f97-4aa3-a0d4-6f7fe960ffb4")
 	)
 	(wire
 		(pts
@@ -18685,6 +18003,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 114.3) (xy 193.04 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac59b52-b1a4-408d-b4eb-f5bc93a6028c")
+	)
+	(wire
+		(pts
 			(xy 363.22 116.84) (xy 373.38 116.84)
 		)
 		(stroke
@@ -18813,16 +18141,6 @@
 		)
 		(uuid "016b04a9-9439-4a71-b38e-d5642adfb56e")
 	)
-	(label "BTN_MENU"
-		(at 317.5 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "041af0ab-4a38-4222-addc-dd989c911902")
-	)
 	(label "D+"
 		(at 63.5 86.36 180)
 		(effects
@@ -18853,16 +18171,6 @@
 		)
 		(uuid "07c6c9e6-a452-4536-9b4c-29fec06bc5a9")
 	)
-	(label "BTN_VOL+"
-		(at 175.26 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "07eed602-d346-409b-bc3d-59ed55ce2d0e")
-	)
 	(label "I2C1_SCL"
 		(at 373.38 109.22 180)
 		(effects
@@ -18872,6 +18180,16 @@
 			(justify right bottom)
 		)
 		(uuid "08326f6d-504e-456c-9447-f408664043a7")
+	)
+	(label "BTN_VOL+"
+		(at 251.46 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0dcbd804-b30c-4d2f-b0dd-82536e6edc95")
 	)
 	(label "NRST"
 		(at 340.36 175.26 0)
@@ -18943,26 +18261,6 @@
 		)
 		(uuid "21298ef7-c537-40ed-b1dc-f111bd110243")
 	)
-	(label "BTN_PLAY"
-		(at 175.26 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "23eb9e12-b95c-414f-9972-cccac6a507ab")
-	)
-	(label "BTN_MENU"
-		(at 210.82 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2b32d578-d668-4db0-b9b9-afbfb20fbd3c")
-	)
 	(label "SD_CMD"
 		(at 317.5 66.04 0)
 		(effects
@@ -18972,16 +18270,6 @@
 			(justify left bottom)
 		)
 		(uuid "2c70e313-088d-427e-833a-45795b601dd2")
-	)
-	(label "BTN_PREV"
-		(at 210.82 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2f72cc60-87b6-4a3f-b95c-5f4c5a77156d")
 	)
 	(label "SD_CMD"
 		(at 335.28 220.98 0)
@@ -18993,6 +18281,16 @@
 		)
 		(uuid "32781be8-7c6b-4a71-863a-656efaf87ab6")
 	)
+	(label "BTN_VOL-"
+		(at 317.5 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33732a61-e9e5-4307-9019-d1c6c8734418")
+	)
 	(label "SD_D3"
 		(at 335.28 218.44 0)
 		(effects
@@ -19003,6 +18301,16 @@
 		)
 		(uuid "34e8b255-0b0f-45b2-9206-19f787b16b9e")
 	)
+	(label "BTN_NEXT"
+		(at 317.5 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34eccd92-afc2-49fd-87d3-d81202945bde")
+	)
 	(label "PGOOD"
 		(at 127 45.72 180)
 		(effects
@@ -19012,6 +18320,16 @@
 			(justify right bottom)
 		)
 		(uuid "37011ca3-7426-477c-a0b4-d2e521f7f0d6")
+	)
+	(label "BTN_MENU"
+		(at 373.38 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "380de6ee-7075-401d-8fdd-de25bd77e138")
 	)
 	(label "OLED_RST"
 		(at 81.28 256.54 0)
@@ -19102,16 +18420,6 @@
 			(justify right bottom)
 		)
 		(uuid "482b570a-6324-4b86-a8ea-aeaf4c20a5b7")
-	)
-	(label "BTN_PREV"
-		(at 373.38 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "49014f69-a5c0-4589-a3de-d784a661ae8d")
 	)
 	(label "I2S_SD"
 		(at 373.38 76.2 180)
@@ -19243,16 +18551,6 @@
 		)
 		(uuid "627b4f10-e441-4918-88d9-a7a2b0cf88bf")
 	)
-	(label "BTN_PLAY"
-		(at 373.38 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "634755d6-16aa-491c-a8c9-22cfaf659a3c")
-	)
 	(label "SPI1_SCK"
 		(at 373.38 63.5 180)
 		(effects
@@ -19313,6 +18611,26 @@
 		)
 		(uuid "75b93ec8-9b43-4a63-aa3f-fcf5a153e43d")
 	)
+	(label "BTN_PREV"
+		(at 251.46 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7735355c-fce3-4cfc-b8c4-f215a2a32ca9")
+	)
+	(label "BTN_PLAY"
+		(at 175.26 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b60078c-d0f0-40d0-85b2-b9a9081275d5")
+	)
 	(label "BOOT0"
 		(at 317.5 60.96 0)
 		(effects
@@ -19332,16 +18650,6 @@
 			(justify right bottom)
 		)
 		(uuid "7ed4b0e9-529b-402a-ac43-0454b55add0f")
-	)
-	(label "BTN_NEXT"
-		(at 175.26 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7ee7eab1-bcb0-4ea3-8cda-54d013cd7fe3")
 	)
 	(label "I2S_SD"
 		(at 233.68 243.84 0)
@@ -19433,6 +18741,16 @@
 		)
 		(uuid "a2180cbf-8ab6-4592-ba93-582f7d9d8d4d")
 	)
+	(label "BTN_PLAY"
+		(at 317.5 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a368219b-a43d-4f71-a759-1ae26a438a6f")
+	)
 	(label "SPI1_MOSI"
 		(at 373.38 68.58 180)
 		(effects
@@ -19452,26 +18770,6 @@
 			(justify right bottom)
 		)
 		(uuid "a504763b-5bb3-4d08-9e05-9c328687d4a2")
-	)
-	(label "BTN_HOLD"
-		(at 317.5 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a68551ff-2239-4a68-ba04-8224d407d188")
-	)
-	(label "BTN_VOL+"
-		(at 317.5 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a7fbff51-f779-436d-a95e-f0da6dee8a75")
 	)
 	(label "I2C1_SDA"
 		(at 231.14 264.16 0)
@@ -19533,16 +18831,6 @@
 		)
 		(uuid "acb827f3-db66-402c-ab43-ce530523b63c")
 	)
-	(label "BTN_VOL-"
-		(at 210.82 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "adc49c7e-a4d4-4263-aa3a-dac563ff9dbf")
-	)
 	(label "D-"
 		(at 55.88 48.26 180)
 		(effects
@@ -19563,15 +18851,15 @@
 		)
 		(uuid "afd62d66-9f47-4f01-95a5-49aac50f3ef8")
 	)
-	(label "BTN_VOL-"
-		(at 317.5 81.28 0)
+	(label "BTN_MENU"
+		(at 175.26 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b9e73643-833a-4c12-8193-c1ed7b00f3bf")
+		(uuid "b9401c30-3731-417d-8e67-0e790ac44b20")
 	)
 	(label "I2C1_SDA"
 		(at 373.38 111.76 180)
@@ -19583,6 +18871,16 @@
 		)
 		(uuid "bbe2d7dc-ab1c-4f23-a185-10bf1b2ac0d4")
 	)
+	(label "BTN_PREV"
+		(at 373.38 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bf1a3693-c0de-41a0-9b1f-84b5418c24c4")
+	)
 	(label "BOOT0"
 		(at 317.5 132.08 180)
 		(effects
@@ -19592,16 +18890,6 @@
 			(justify right bottom)
 		)
 		(uuid "c07e655e-b003-4bf9-8c4a-01c8b00affde")
-	)
-	(label "BTN_HOLD"
-		(at 243.84 38.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c5649c5f-e9aa-4e84-9afa-83161282f095")
 	)
 	(label "DAC_SD"
 		(at 182.88 129.54 0)
@@ -19643,6 +18931,16 @@
 		)
 		(uuid "d2d83fff-fb78-4ab8-8fbb-3b06ee533ab6")
 	)
+	(label "BTN_VOL+"
+		(at 317.5 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3adef22-a1ad-4f72-99eb-3ba844a7b465")
+	)
 	(label "D+"
 		(at 55.88 53.34 180)
 		(effects
@@ -19673,6 +18971,16 @@
 		)
 		(uuid "d8eb6167-2501-4f24-8ec9-f62a48dab19e")
 	)
+	(label "BTN_VOL-"
+		(at 213.36 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc3bcd2c-59bd-4374-8ada-622937cc090e")
+	)
 	(label "CHG"
 		(at 127 40.64 180)
 		(effects
@@ -19682,16 +18990,6 @@
 			(justify right bottom)
 		)
 		(uuid "df6397a0-5820-4292-9fef-914793f0a20a")
-	)
-	(label "BTN_NEXT"
-		(at 317.5 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e47eb331-6aca-4dd5-a661-52625cda2342")
 	)
 	(label "SD_CK"
 		(at 317.5 101.6 0)
@@ -19713,6 +19011,16 @@
 		)
 		(uuid "e9ab004a-0b5b-4ac1-b2a3-2009d80aeede")
 	)
+	(label "BTN_NEXT"
+		(at 213.36 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9d1a242-467a-496d-ba75-fec3353bada8")
+	)
 	(label "HP_L"
 		(at 259.08 167.64 0)
 		(effects
@@ -19732,6 +19040,16 @@
 			(justify left bottom)
 		)
 		(uuid "f128fe71-8d3b-421b-adb7-bbca81fb7f8f")
+	)
+	(label "+2V1"
+		(at 93.98 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f14add7b-a37b-481c-9e79-22211c5e3915")
 	)
 	(label "D-"
 		(at 43.18 83.82 0)
@@ -19785,7 +19103,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 58.42 0)
+		(at 271.78 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19795,8 +19113,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "001c1a03-3a6d-4b8b-8062-4b866bf2fdae")
-		(property "Reference" "#PWR063"
-			(at 195.58 64.77 0)
+		(property "Reference" "#PWR080"
+			(at 271.78 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19807,7 +19125,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 63.5 0)
+			(at 271.78 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19817,7 +19135,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 58.42 0)
+			(at 271.78 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19828,7 +19146,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 58.42 0)
+			(at 271.78 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19839,7 +19157,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 58.42 0)
+			(at 271.78 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19855,7 +19173,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR063")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -20172,7 +19490,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02a01fca-3023-473b-b9bb-f4812d631a2c")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR089"
 			(at 287.02 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -20232,121 +19550,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR090")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Halcyon:CL10C150JB8NNNC")
-		(at 187.96 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "032c9d53-488d-4dbb-83cb-88c0f013a43b")
-		(property "Reference" "C25"
-			(at 188.214 104.648 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "15pF 50V"
-			(at 188.214 108.204 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 187.96 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10C150JB8NNNC_15pF-150-5-50V_C1644.html"
-			(at 187.96 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15pF (150) ±5% 50V"
-			(at 187.96 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 187.96 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10C150JB8NNNC"
-			(at 187.96 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C1644"
-			(at 187.96 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d710e025-cdce-4a98-a6aa-0aec85b593dd")
-		)
-		(pin "1"
-			(uuid "b49c3ba9-6ace-4908-98b1-592b97fd2a1d")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C25")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -20478,7 +19682,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06838078-010b-480a-b260-cd7d493bb3c6")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR0108"
 			(at 393.7 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -20538,7 +19742,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0109")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -20555,7 +19759,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06f7fda9-1b0b-45a0-8506-6fdc1cb09032")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR075"
 			(at 256.54 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -20615,7 +19819,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR077")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -21295,7 +20499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12120e72-2016-4d00-a5b0-0ed6c87e6f0a")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR090"
 			(at 287.02 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -21355,7 +20559,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR091")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -21477,84 +20681,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 269.24 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "159c90f1-f278-4f40-8a68-bfb38f61552f")
-		(property "Reference" "#PWR082"
-			(at 269.24 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 269.24 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 269.24 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 269.24 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 269.24 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f80819f8-a0bd-4e31-b6d6-4c3e41654691")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR082")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 370.84 238.76 0)
 		(mirror y)
 		(unit 1)
@@ -21565,7 +20691,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "163a4fb8-c2b7-425a-9342-0d7bffb183a8")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR0106"
 			(at 370.84 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -21625,7 +20751,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0107")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -21720,7 +20846,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1aad80cf-bccd-45ff-af66-c23e5ffde735")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR0109"
 			(at 393.7 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -21780,7 +20906,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0110")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -22532,7 +21658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23e68cb4-70cd-447c-822a-7d7354693df4")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR065"
 			(at 215.9 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -22592,7 +21718,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR066")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -22610,7 +21736,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24066c61-9714-4db4-a4ab-e11086f1d81c")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR0107"
 			(at 393.7 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -22670,7 +21796,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0108")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -22755,7 +21881,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
-		(at 190.5 58.42 0)
+		(at 266.7 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22764,8 +21890,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24b12654-7268-486a-ad3c-751fbff0ffdb")
-		(property "Reference" "SW3"
-			(at 190.5 55.88 0)
+		(property "Reference" "SW5"
+			(at 266.7 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22775,7 +21901,7 @@
 			)
 		)
 		(property "Value" "HX-2X4X3.5CA-2.5N"
-			(at 182.88 60.96 0)
+			(at 259.08 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22785,7 +21911,7 @@
 			)
 		)
 		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
-			(at 190.5 63.5 0)
+			(at 266.7 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22796,7 +21922,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234137.pdf"
-			(at 190.5 66.04 0)
+			(at 266.7 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22807,7 +21933,7 @@
 			)
 		)
 		(property "Description" "SWITCH TACTILE SPST 250gf SMD R/A"
-			(at 190.5 76.2 0)
+			(at 266.7 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22818,7 +21944,7 @@
 			)
 		)
 		(property "Manufacturer" "hanxia(韩下)"
-			(at 190.5 68.58 0)
+			(at 266.7 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22829,7 +21955,7 @@
 			)
 		)
 		(property "MPN" "HX-2x4x3.5CA-2.5N"
-			(at 190.5 71.12 0)
+			(at 266.7 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22840,7 +21966,7 @@
 			)
 		)
 		(property "LCSC Part" "C49234137"
-			(at 190.5 73.66 0)
+			(at 266.7 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22865,7 +21991,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "SW3")
+					(reference "SW5")
 					(unit 1)
 				)
 			)
@@ -22882,7 +22008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "269f22ab-f88b-4f2e-b411-328425f785a3")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR064"
 			(at 215.9 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -22942,7 +22068,87 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR065")
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 347.98 182.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26b29ce4-3994-4916-9610-ef3922494dd6")
+		(property "Reference" "TP7"
+			(at 353.06 182.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 353.06 184.1499 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 347.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 347.98 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89f0bfe6-3645-4990-90c7-d844f09e1537")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -23104,7 +22310,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 231.14 27.94 0)
+		(at 233.68 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23114,8 +22320,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2919368e-8e85-4e06-ad9c-3184d007ffc8")
-		(property "Reference" "#PWR069"
-			(at 231.14 34.29 0)
+		(property "Reference" "#PWR068"
+			(at 233.68 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23126,7 +22332,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 231.14 33.02 0)
+			(at 233.68 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23136,7 +22342,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 27.94 0)
+			(at 233.68 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23147,7 +22353,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 27.94 0)
+			(at 233.68 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23158,7 +22364,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.14 27.94 0)
+			(at 233.68 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23174,7 +22380,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR069")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -23253,6 +22459,86 @@
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 347.98 177.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a77db87-db46-43dc-93c2-974dc19015cf")
+		(property "Reference" "TP5"
+			(at 353.06 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 353.06 179.0699 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 347.98 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 347.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f97fe38c-a1fa-4b86-baef-53e4dbdd338e")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -23346,7 +22632,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ab10873-1003-41cd-b88b-126976562fd5")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR084"
 			(at 274.32 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -23406,7 +22692,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR085")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -23445,7 +22731,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Halcyon:L0603"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 96.52 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -23730,7 +23016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f037ed9-d8f1-44ed-af4a-401e362c62c1")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR067"
 			(at 215.9 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -23790,7 +23076,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR068")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -23920,7 +23206,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30b00dd3-73ea-4f2f-bdca-f1e2c5918ad3")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0105"
 			(at 345.44 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -23980,7 +23266,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0106")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -24190,7 +23476,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34c8b34b-6d8d-453f-b694-2c639f40eac3")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR096"
 			(at 307.34 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -24250,7 +23536,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR097")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -24345,7 +23631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35704680-e247-4a75-9ae4-72852e8310a3")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0103"
 			(at 342.9 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -24405,7 +23691,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0104")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -24423,7 +23709,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a670677-a293-4cff-8e9f-fa0f492e30dd")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0104"
 			(at 345.44 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -24483,7 +23769,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0105")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -24692,7 +23978,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c76c472-c91e-4f2e-a1d4-0c642767d01d")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR0111"
 			(at 396.24 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -24752,7 +24038,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0112")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -25119,7 +24405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "444de816-1d1d-40f2-a493-2c65902f2e1c")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR087"
 			(at 276.86 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -25179,7 +24465,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR088")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -25301,7 +24587,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 27.94 0)
+		(at 195.58 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25312,7 +24598,7 @@
 		(fields_autoplaced yes)
 		(uuid "474ca42c-6f0c-4ed5-8d86-c59b279f83ec")
 		(property "Reference" "#PWR061"
-			(at 195.58 34.29 0)
+			(at 195.58 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25323,7 +24609,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 33.02 0)
+			(at 195.58 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25333,7 +24619,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 27.94 0)
+			(at 195.58 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25344,7 +24630,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 27.94 0)
+			(at 195.58 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25355,7 +24641,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 27.94 0)
+			(at 195.58 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26427,7 +25713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59791c75-9d30-4d33-a739-04a589a1b3e6")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR079"
 			(at 266.7 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -26487,7 +25773,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR081")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -26722,7 +26008,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
-		(at 190.5 27.94 0)
+		(at 190.5 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26732,7 +26018,7 @@
 		(dnp no)
 		(uuid "5c82f0cd-1d92-4e2b-bee5-9b857f77171e")
 		(property "Reference" "SW1"
-			(at 190.5 25.4 0)
+			(at 190.5 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26742,7 +26028,7 @@
 			)
 		)
 		(property "Value" "HX-2X4X3.5CA-2.5N"
-			(at 182.88 30.48 0)
+			(at 182.88 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26752,39 +26038,6 @@
 			)
 		)
 		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
-			(at 190.5 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234137.pdf"
-			(at 190.5 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SWITCH TACTILE SPST 250gf SMD R/A"
-			(at 190.5 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "hanxia(韩下)"
 			(at 190.5 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -26795,7 +26048,7 @@
 				)
 			)
 		)
-		(property "MPN" "HX-2x4x3.5CA-2.5N"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234137.pdf"
 			(at 190.5 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -26806,8 +26059,41 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C49234137"
+		(property "Description" "SWITCH TACTILE SPST 250gf SMD R/A"
+			(at 190.5 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hanxia(韩下)"
 			(at 190.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HX-2x4x3.5CA-2.5N"
+			(at 190.5 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C49234137"
+			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27043,7 +26329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ed673d1-a7c4-4ceb-adb3-8c178ba31edd")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR072"
 			(at 243.84 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -27103,7 +26389,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR074")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -27226,7 +26512,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 231.14 43.18 0)
+		(at 233.68 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27236,8 +26522,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fab85b9-1564-47f4-8396-4e69e6816145")
-		(property "Reference" "#PWR070"
-			(at 231.14 49.53 0)
+		(property "Reference" "#PWR069"
+			(at 233.68 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27248,7 +26534,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 231.14 48.26 0)
+			(at 233.68 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27258,7 +26544,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 43.18 0)
+			(at 233.68 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27269,7 +26555,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 43.18 0)
+			(at 233.68 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27280,7 +26566,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.14 43.18 0)
+			(at 233.68 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27296,7 +26582,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR070")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -27453,6 +26739,84 @@
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "TestPoint_1")
+		(lib_id "Connector:TestPoint")
+		(at 73.66 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "62dea6a2-9369-48e2-ba6b-36ffbe90bf3e")
+		(property "Reference" "TP1"
+			(at 71.12 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT+"
+			(at 68.58 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_2.5x2.5mm"
+			(at 73.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 73.66 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc89bf94-1664-4238-a176-5c275ca9c3f9")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -27740,7 +27104,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6681cfc5-07cd-4a78-abc7-04ac2217635a")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR095"
 			(at 294.64 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -27800,7 +27164,87 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR096")
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 347.98 172.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66d07ef9-1ad9-4607-9f46-a4e6d35f1b34")
+		(property "Reference" "TP3"
+			(at 353.06 172.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 353.06 173.9899 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 347.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 347.98 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f99527ed-b8c8-42f3-a08b-32e9945dd0d5")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -27895,7 +27339,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68c4f47e-7a01-412c-9819-4f999e2f97bc")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR077"
 			(at 261.62 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -27955,7 +27399,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR079")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -28085,7 +27529,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a9bf7aa-e846-4791-ac94-c0b902b550ef")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR086"
 			(at 276.86 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -28145,7 +27589,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR087")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -28729,7 +28173,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
-		(at 190.5 43.18 0)
+		(at 190.5 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28739,7 +28183,7 @@
 		(dnp no)
 		(uuid "721b4a75-5e14-4364-af2b-3326844a6d59")
 		(property "Reference" "SW2"
-			(at 190.5 40.64 0)
+			(at 190.5 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28749,7 +28193,7 @@
 			)
 		)
 		(property "Value" "HX-2X4X3.5CA-2.5N"
-			(at 182.88 45.72 0)
+			(at 182.88 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28759,50 +28203,6 @@
 			)
 		)
 		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
-			(at 190.5 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234137.pdf"
-			(at 190.5 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SWITCH TACTILE SPST 250gf SMD R/A"
-			(at 190.5 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "hanxia(韩下)"
-			(at 190.5 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HX-2x4x3.5CA-2.5N"
 			(at 190.5 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -28813,8 +28213,52 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C49234137"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234137.pdf"
 			(at 190.5 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SWITCH TACTILE SPST 250gf SMD R/A"
+			(at 190.5 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hanxia(韩下)"
+			(at 190.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HX-2x4x3.5CA-2.5N"
+			(at 190.5 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C49234137"
+			(at 190.5 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29083,7 +28527,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7469d72c-15bb-4f7a-b334-fd2f92a938e6")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR083"
 			(at 271.78 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -29143,7 +28587,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR084")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -29346,120 +28790,6 @@
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
 					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Halcyon:CL10C150JB8NNNC")
-		(at 187.96 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7699c409-73fe-44b7-a7f9-acdfd24889bb")
-		(property "Reference" "C26"
-			(at 189.738 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "15pF 50V"
-			(at 188.468 118.618 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 187.96 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10C150JB8NNNC_15pF-150-5-50V_C1644.html"
-			(at 187.96 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15pF (150) ±5% 50V"
-			(at 187.96 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 187.96 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10C150JB8NNNC"
-			(at 187.96 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C1644"
-			(at 187.96 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9fcd948a-31d3-4b09-95bb-387b2a8c747e")
-		)
-		(pin "1"
-			(uuid "12f59575-69c3-4c71-9f2f-1bce2efb60c6")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -30226,7 +29556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e7aa854-c353-4380-9c44-a27b29c447dc")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR092"
 			(at 294.64 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -30286,7 +29616,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR093")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -30424,7 +29754,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fb31a10-b399-48b1-a6e7-52a3920f9a20")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR076"
 			(at 261.62 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -30484,7 +29814,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR078")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -30626,7 +29956,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "812da861-8f34-4396-a925-871c2ab346d7")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0101"
 			(at 340.36 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -30686,7 +30016,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0102")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -30704,7 +30034,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8385bd92-b7b9-4cf9-8afc-bef0c34a51b5")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR094"
 			(at 294.64 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -30764,119 +30094,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR095")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Halcyon:TS342A2P-WZ")
-		(at 388.62 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "85d18029-6e7f-4aec-adea-afcb468b3f54")
-		(property "Reference" "SW8"
-			(at 388.62 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TS342A2P-WZ"
-			(at 388.62 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Halcyon:SW-SMD_L4.0-W2.9-LS5.0"
-			(at 388.62 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_SHOU-HAN-TS342A2P-WZ_C557591.html"
-			(at 388.62 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2P SMD SWITCH TACTILE SPST"
-			(at 388.62 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "SHOU HAN(首韩)"
-			(at 388.62 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS342A2P-WZ"
-			(at 388.62 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C557591"
-			(at 388.62 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "69ef1cd8-ced2-4998-9173-d0811c708195")
-		)
-		(pin "2"
-			(uuid "d4a1b55c-1efb-41d0-bb62-378d0f85a873")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "SW8")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -31206,7 +30424,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8992b852-379c-414e-9359-22c23af25dee")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR0110"
 			(at 393.7 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -31266,7 +30484,87 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0111")
+					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 347.98 180.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94a46064-98b3-4835-a6da-85850e12fbc1")
+		(property "Reference" "TP6"
+			(at 353.06 180.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 353.06 181.6099 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 347.98 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 347.98 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6977b930-f0a4-4713-83ae-2023d3930723")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -31960,6 +31258,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Halcyon:FCC0603N120J500CT")
+		(at 187.96 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9811d3d1-2c97-4cae-8997-d3e07d6ef1a4")
+		(property "Reference" "C26"
+			(at 189.484 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12pF 50V"
+			(at 188.468 118.364 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 187.96 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5137591.pdf"
+			(at 187.96 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN(富捷)"
+			(at 187.96 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FCC0603N120J500CT"
+			(at 187.96 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5137591"
+			(at 187.96 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "967e3884-e3cb-4db4-9f06-41f723894ca0")
+		)
+		(pin "2"
+			(uuid "41454482-9470-4a04-b128-c4150407acdb")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Halcyon:CL21B106KPQNNNE")
 		(at 307.34 223.52 0)
 		(unit 1)
@@ -32265,6 +31677,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 347.98 175.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b889bb4-290b-4173-9006-b1c50e870a5c")
+		(property "Reference" "TP4"
+			(at 353.06 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 353.06 176.5299 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 347.98 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 347.98 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d7e6345-a1ac-44f6-8e3b-70a96a500b5a")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Halcyon:CL05A104KA5NNNC")
 		(at 304.8 63.5 0)
 		(unit 1)
@@ -32391,7 +31883,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0d18075-d58d-49c6-95ea-fe1569f0154d")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR063"
 			(at 215.9 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -32451,7 +31943,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR064")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -32469,7 +31961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a10aa7c6-7a6f-44e5-973f-ed007ec4b950")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR099"
 			(at 325.12 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -32529,7 +32021,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0100")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -32660,7 +32152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a27c2a9d-c4e8-44a5-9738-1aa2ea3e29cb")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0100"
 			(at 332.74 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -32720,7 +32212,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0101")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -33114,7 +32606,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
-		(at 226.06 27.94 0)
+		(at 228.6 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33123,8 +32615,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab612d32-2f1e-4640-9f5e-d3cf863044cd")
-		(property "Reference" "SW4"
-			(at 226.06 25.4 0)
+		(property "Reference" "SW3"
+			(at 228.6 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33134,7 +32626,7 @@
 			)
 		)
 		(property "Value" "HX-2X4X3.5CA-2.5N"
-			(at 218.44 30.48 0)
+			(at 220.98 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33144,7 +32636,7 @@
 			)
 		)
 		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
-			(at 226.06 33.02 0)
+			(at 228.6 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33155,7 +32647,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234137.pdf"
-			(at 226.06 35.56 0)
+			(at 228.6 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33166,7 +32658,7 @@
 			)
 		)
 		(property "Description" "SWITCH TACTILE SPST 250gf SMD R/A"
-			(at 226.06 45.72 0)
+			(at 228.6 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33177,7 +32669,7 @@
 			)
 		)
 		(property "Manufacturer" "hanxia(韩下)"
-			(at 226.06 38.1 0)
+			(at 228.6 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33188,7 +32680,7 @@
 			)
 		)
 		(property "MPN" "HX-2x4x3.5CA-2.5N"
-			(at 226.06 40.64 0)
+			(at 228.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33199,7 +32691,7 @@
 			)
 		)
 		(property "LCSC Part" "C49234137"
-			(at 226.06 43.18 0)
+			(at 228.6 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33224,7 +32716,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "SW4")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -33242,7 +32734,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abdb4a8c-8625-4325-89b1-13ed767ff7d6")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR0102"
 			(at 340.36 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -33302,7 +32794,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0103")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -33553,7 +33045,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "af3c2463-4cd1-4270-915f-bf1a9deb9024")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR091"
 			(at 294.64 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -33613,7 +33105,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR092")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -33775,7 +33267,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2671701-14db-4ab3-a264-32689823b019")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR078"
 			(at 264.16 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -33835,7 +33327,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR080")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -33931,7 +33423,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b567431c-cd89-45d0-b3ff-c674858381e4")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR074"
 			(at 254 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -33991,7 +33483,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR076")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -34190,6 +33682,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 388.62 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b86049cf-168b-42de-b9c9-d24718d2c3c6")
+		(property "Reference" "JP1"
+			(at 388.62 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 388.62 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 388.62 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 388.62 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa676771-75d9-4214-896f-c581ce0d2135")
+		)
+		(pin "2"
+			(uuid "f28bc638-32d1-44a6-a465-037dc0636a59")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 281.94 238.76 0)
 		(unit 1)
@@ -34201,7 +33773,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba3a3ab5-94c6-492b-9cb6-a6cc658e04cb")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR088"
 			(at 281.94 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -34261,7 +33833,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR089")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -34501,98 +34073,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 353.06 177.8 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bdcbf84c-7823-45b8-8b25-34d0bd4b6456")
-		(property "Reference" "J3"
-			(at 347.98 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x06_Pin"
-			(at 363.22 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x06_P1.00mm_Vertical"
-			(at 353.06 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 353.06 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 353.06 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7326dfe1-f65e-4d95-9780-003b12ac859f")
-		)
-		(pin "6"
-			(uuid "566d6ae0-c027-439b-9a74-dd46970dc829")
-		)
-		(pin "5"
-			(uuid "c1c6af6f-b342-40ba-8911-bf15057d4492")
-		)
-		(pin "4"
-			(uuid "314c6cf1-0524-44ea-9d69-71f5b588222e")
-		)
-		(pin "3"
-			(uuid "db8318e3-0c0e-4ac8-ae10-3e05831eabce")
-		)
-		(pin "2"
-			(uuid "77e9d76a-0132-497b-a81b-3d9eaf9c51f1")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:NetTie_2")
 		(at 246.38 172.72 0)
 		(unit 1)
@@ -34684,7 +34164,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "beba35da-690a-4675-aefe-622215aba637")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR073"
 			(at 243.84 280.67 0)
 			(hide yes)
 			(show_name no)
@@ -34744,7 +34224,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR075")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -35297,7 +34777,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c821f617-485c-43cd-ab0f-d9f19eb0d820")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR098"
 			(at 309.88 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -35357,7 +34837,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR099")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -35452,7 +34932,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9909806-168d-4201-bd36-17158b47b69a")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR085"
 			(at 274.32 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -35512,7 +34992,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR086")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -36194,7 +35674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d283e81d-c6a7-4d93-927d-4769da6b6d4c")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR097"
 			(at 307.34 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -36254,7 +35734,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR098")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -36271,7 +35751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d295ab22-6af7-4edf-a957-75928662acb4")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR070"
 			(at 241.3 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -36331,7 +35811,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR072")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -36748,124 +36228,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:HX-PH2.0-2AWB")
-		(at 71.12 71.12 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d5758522-aabc-4957-bbf1-967245272f01")
-		(property "Reference" "J1"
-			(at 66.04 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "JST PH"
-			(at 71.12 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Halcyon:CONN-SMD_2P-P2.00_HX-PH2.0-2AWB"
-			(at 71.12 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C52016426.pdf"
-			(at 71.12 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 71.12 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "hanxia(韩下)"
-			(at 71.12 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HX-PH2.0-2AWB"
-			(at 71.12 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C52016426"
-			(at 71.12 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "234b3195-fdf7-4805-badf-eff334050209")
-		)
-		(pin "3"
-			(uuid "2685f5cd-3798-41eb-9067-2f749757f862")
-		)
-		(pin "4"
-			(uuid "89751fdb-8a50-4fd1-b609-0436ae6d7681")
-		)
-		(pin "1"
-			(uuid "58f511f0-e23d-4d4b-8656-e369c29ccaf0")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 147.32 81.28 0)
 		(unit 1)
@@ -37191,7 +36553,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcc9abb7-a3ec-4e6c-bfc4-59579e07b377")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR093"
 			(at 294.64 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -37251,7 +36613,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR094")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -38436,7 +37798,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e745195d-952b-4ca0-8771-3e91a1bda107")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 274.32 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38549,7 +37911,87 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "J2")
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 347.98 185.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e77330ef-b98d-43ff-aca0-f514df71a866")
+		(property "Reference" "TP8"
+			(at 353.06 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 353.06 186.6899 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 347.98 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 347.98 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "879f0788-2caf-488a-a9d8-331972ba8181")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -38567,7 +38009,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e77fdd4f-30cc-44b9-884e-067859afb9cf")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR071"
 			(at 243.84 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -38627,7 +38069,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR073")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -39061,6 +38503,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Halcyon:FCC0603N120J500CT")
+		(at 187.96 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb515379-0659-4919-98b7-01b8ad10bea5")
+		(property "Reference" "C25"
+			(at 188.468 104.648 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12pF 50V"
+			(at 188.214 108.204 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 187.96 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5137591.pdf"
+			(at 187.96 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FOJAN(富捷)"
+			(at 187.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FCC0603N120J500CT"
+			(at 187.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5137591"
+			(at 187.96 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9163986-6b69-4063-824b-a6d817d657bb")
+		)
+		(pin "2"
+			(uuid "3fc33cf3-7d00-4ac0-8e76-e428dad52d5a")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Halcyon:TPS62A0569DRLR")
 		(at 45.72 187.96 0)
 		(unit 1)
@@ -39310,7 +38866,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
-		(at 226.06 43.18 0)
+		(at 228.6 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39319,8 +38875,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee53f3a3-1166-4b39-932d-d1fbc292a5b7")
-		(property "Reference" "SW5"
-			(at 226.06 40.64 0)
+		(property "Reference" "SW4"
+			(at 228.6 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39330,7 +38886,7 @@
 			)
 		)
 		(property "Value" "HX-2X4X3.5CA-2.5N"
-			(at 218.44 45.72 0)
+			(at 220.98 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39340,7 +38896,7 @@
 			)
 		)
 		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
-			(at 226.06 48.26 0)
+			(at 228.6 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39351,7 +38907,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234137.pdf"
-			(at 226.06 50.8 0)
+			(at 228.6 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39362,7 +38918,7 @@
 			)
 		)
 		(property "Description" "SWITCH TACTILE SPST 250gf SMD R/A"
-			(at 226.06 60.96 0)
+			(at 228.6 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39373,7 +38929,7 @@
 			)
 		)
 		(property "Manufacturer" "hanxia(韩下)"
-			(at 226.06 53.34 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39384,7 +38940,7 @@
 			)
 		)
 		(property "MPN" "HX-2x4x3.5CA-2.5N"
-			(at 226.06 55.88 0)
+			(at 228.6 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39395,7 +38951,7 @@
 			)
 		)
 		(property "LCSC Part" "C49234137"
-			(at 226.06 58.42 0)
+			(at 228.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39420,7 +38976,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "SW5")
+					(reference "SW4")
 					(unit 1)
 				)
 			)
@@ -39437,7 +38993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eec15c6e-ca11-4024-b550-01c6c3fdc9d7")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR066"
 			(at 215.9 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -39497,7 +39053,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR067")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -39617,7 +39173,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 43.18 0)
+		(at 195.58 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39628,7 +39184,7 @@
 		(fields_autoplaced yes)
 		(uuid "f02f337d-96ab-47e4-b431-8254ddeed834")
 		(property "Reference" "#PWR062"
-			(at 195.58 49.53 0)
+			(at 195.58 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39639,7 +39195,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 48.26 0)
+			(at 195.58 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39649,7 +39205,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 43.18 0)
+			(at 195.58 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39660,7 +39216,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 43.18 0)
+			(at 195.58 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39671,7 +39227,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 43.18 0)
+			(at 195.58 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39772,7 +39328,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:HX-2X4X3.5CA-2.5N")
-		(at 226.06 58.42 0)
+		(at 266.7 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39782,7 +39338,7 @@
 		(dnp no)
 		(uuid "f250e34d-74f5-4770-8012-0c5f8d26b016")
 		(property "Reference" "SW6"
-			(at 226.06 55.88 0)
+			(at 266.7 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39792,7 +39348,7 @@
 			)
 		)
 		(property "Value" "HX-2X4X3.5CA-2.5N"
-			(at 218.44 60.96 0)
+			(at 259.08 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39802,7 +39358,7 @@
 			)
 		)
 		(property "Footprint" "Halcyon:SW-SMD_HX-2X4X3.5CA-2.5N"
-			(at 226.06 63.5 0)
+			(at 266.7 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39813,7 +39369,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C49234137.pdf"
-			(at 226.06 66.04 0)
+			(at 266.7 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39824,7 +39380,7 @@
 			)
 		)
 		(property "Description" "SWITCH TACTILE SPST 250gf SMD R/A"
-			(at 226.06 76.2 0)
+			(at 266.7 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39835,7 +39391,7 @@
 			)
 		)
 		(property "Manufacturer" "hanxia(韩下)"
-			(at 226.06 68.58 0)
+			(at 266.7 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39846,7 +39402,7 @@
 			)
 		)
 		(property "MPN" "HX-2x4x3.5CA-2.5N"
-			(at 226.06 71.12 0)
+			(at 266.7 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39857,7 +39413,7 @@
 			)
 		)
 		(property "LCSC Part" "C49234137"
-			(at 226.06 73.66 0)
+			(at 266.7 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40196,129 +39752,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Halcyon:MSK12C02G15-B")
-		(at 261.62 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f6744f60-e7c1-4dfa-8de2-f519c0734cce")
-		(property "Reference" "SW7"
-			(at 256.54 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "MSK12C02G15-B"
-			(at 256.54 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Halcyon:SW-SMD_MSK12C02G15-B"
-			(at 261.62 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C22435661.pdf"
-			(at 261.62 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 261.62 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "HanElectricity(瀚源)"
-			(at 261.62 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MSK12C02G15-B"
-			(at 261.62 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C22435661"
-			(at 261.62 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "18e0fb27-9fc1-4a08-a8aa-d4fecd754e97")
-		)
-		(pin "3"
-			(uuid "8d78da66-7a73-4e8b-bb5b-003db250b6d3")
-		)
-		(pin "4"
-			(uuid "ff0c1110-028c-427f-8a66-a9fa7777a0bd")
-		)
-		(pin "1"
-			(uuid "f4e7aa85-40ce-4b37-bc7b-21f0e434f374")
-		)
-		(pin "2"
-			(uuid "7f34415e-a9f3-4962-ba52-e677a1572bbb")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "SW7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VBUS")
 		(at 53.34 78.74 0)
 		(unit 1)
@@ -40407,7 +39840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f761c21f-e039-4404-81ab-756fc3112fde")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR082"
 			(at 271.78 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -40467,7 +39900,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR083")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -40779,6 +40212,84 @@
 		)
 	)
 	(symbol
+		(lib_name "TestPoint_2")
+		(lib_id "Connector:TestPoint")
+		(at 73.66 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa261dea-45ff-4f0e-90ee-ed07ba78227e")
+		(property "Reference" "TP2"
+			(at 71.12 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT-"
+			(at 68.58 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_2.5x2.5mm"
+			(at 73.66 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 73.66 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df83e776-9812-4677-8a59-a636475f9171")
+		)
+		(instances
+			(project "Halcyon"
+				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 124.46 73.66 0)
 		(unit 1)
@@ -41048,7 +40559,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 231.14 58.42 0)
+		(at 271.78 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41058,8 +40569,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff9a9891-9627-4eaf-96e6-2a4d05e0dca9")
-		(property "Reference" "#PWR071"
-			(at 231.14 64.77 0)
+		(property "Reference" "#PWR081"
+			(at 271.78 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41070,7 +40581,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 231.14 63.5 0)
+			(at 271.78 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41080,7 +40591,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 58.42 0)
+			(at 271.78 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41091,7 +40602,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 58.42 0)
+			(at 271.78 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41102,7 +40613,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.14 58.42 0)
+			(at 271.78 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41118,7 +40629,7 @@
 		(instances
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR071")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
