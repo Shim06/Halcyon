@@ -3728,6 +3728,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Halcyon:FCC0603N120J500CT"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 1.778 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "12pF 50V"
+				(at 3.556 -1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.635 0.635)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5137591.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "FOJAN(富捷)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "FCC0603N120J500CT"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C5137591"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FCC0603N120J500CT_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FCC0603N120J500CT_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Halcyon:HX-2X4X3.5CA-2.5N"
 			(pin_names
 				(hide yes)
@@ -11366,170 +11530,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Halcyon:FCC0603N120J500CT"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 1.778 1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "12pF 50V"
-				(at 3.556 -1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.635 0.635)
-					)
-				)
-			)
-			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C5137591.pdf"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "FOJAN(富捷)"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "FCC0603N120J500CT"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C5137591"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "FCC0603N120J500CT_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "FCC0603N120J500CT_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+1V8"
 			(power global)
 			(pin_numbers
@@ -12866,7 +12866,7 @@
 		(uuid "153a7c07-159f-48e8-bb1c-685b66c65493")
 	)
 	(junction
-		(at 307.34 228.6)
+		(at 308.61 233.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1947bc4e-47b5-4884-bb3f-7fa3a8a33713")
@@ -12890,7 +12890,7 @@
 		(uuid "1f131b4b-c110-4da1-af60-66d17b5aca91")
 	)
 	(junction
-		(at 45.72 248.92)
+		(at 46.99 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a15ea2b-eef1-4cb7-a6d9-9288265c905b")
@@ -12906,6 +12906,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e0581fe-7610-4152-addd-d16b230a3557")
+	)
+	(junction
+		(at 318.77 223.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f340abc-04a0-4a76-8121-084c028fc7c3")
 	)
 	(junction
 		(at 68.58 134.62)
@@ -13016,7 +13022,7 @@
 		(uuid "64502858-0da5-402b-90ee-fd6e10ce19d7")
 	)
 	(junction
-		(at 307.34 218.44)
+		(at 308.61 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6dee535a-d47e-4690-b037-9dbe87117243")
@@ -13076,7 +13082,7 @@
 		(uuid "86e3fd85-a2a1-4e4f-8a06-38d02599116b")
 	)
 	(junction
-		(at 45.72 259.08)
+		(at 46.99 256.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "87f8dca7-684a-4d3c-bece-360d42ee1b0b")
@@ -13254,6 +13260,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5666348-35d6-4122-ab84-636021c1577d")
+	)
+	(junction
+		(at 57.15 246.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5ed1999-2b03-4205-8451-f07dda2e1dd6")
 	)
 	(junction
 		(at 91.44 246.38)
@@ -14183,7 +14195,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 228.6) (xy 307.34 231.14)
+			(xy 308.61 233.68) (xy 308.61 236.22)
 		)
 		(stroke
 			(width 0)
@@ -14543,7 +14555,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 259.08) (xy 45.72 259.08)
+			(xy 57.15 256.54) (xy 46.99 256.54)
 		)
 		(stroke
 			(width 0)
@@ -14573,7 +14585,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 218.44) (xy 317.5 218.44)
+			(xy 308.61 223.52) (xy 318.77 223.52)
 		)
 		(stroke
 			(width 0)
@@ -14593,7 +14605,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 215.9) (xy 307.34 218.44)
+			(xy 308.61 220.98) (xy 308.61 223.52)
 		)
 		(stroke
 			(width 0)
@@ -14620,6 +14632,16 @@
 			(type default)
 		)
 		(uuid "45050de1-b0e7-4227-a57d-ee2f4626389e")
+	)
+	(wire
+		(pts
+			(xy 318.77 223.52) (xy 345.44 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "471d901c-43f1-4302-8db6-75dd4bbcce25")
 	)
 	(wire
 		(pts
@@ -14903,7 +14925,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 218.44) (xy 317.5 220.98)
+			(xy 318.77 223.52) (xy 318.77 226.06)
 		)
 		(stroke
 			(width 0)
@@ -15053,7 +15075,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 228.6) (xy 307.34 228.6)
+			(xy 318.77 233.68) (xy 308.61 233.68)
 		)
 		(stroke
 			(width 0)
@@ -15173,7 +15195,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 248.92) (xy 45.72 251.46)
+			(xy 46.99 246.38) (xy 46.99 248.92)
 		)
 		(stroke
 			(width 0)
@@ -15353,7 +15375,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 256.54) (xy 45.72 259.08)
+			(xy 46.99 254) (xy 46.99 256.54)
 		)
 		(stroke
 			(width 0)
@@ -15733,7 +15755,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 220.98) (xy 307.34 218.44)
+			(xy 308.61 226.06) (xy 308.61 223.52)
 		)
 		(stroke
 			(width 0)
@@ -15903,7 +15925,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 259.08) (xy 45.72 261.62)
+			(xy 46.99 256.54) (xy 46.99 259.08)
 		)
 		(stroke
 			(width 0)
@@ -15970,16 +15992,6 @@
 			(type default)
 		)
 		(uuid "95cb8405-7224-4d60-826c-e739764b82d1")
-	)
-	(wire
-		(pts
-			(xy 345.44 223.52) (xy 332.74 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95dadae5-cae0-4a9c-912b-c2e2839a828e")
 	)
 	(wire
 		(pts
@@ -16103,6 +16115,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 246.38) (xy 91.44 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b7e9748-687f-4257-81d8-fb7ea4bf9521")
+	)
+	(wire
+		(pts
 			(xy 119.38 53.34) (xy 124.46 53.34)
 		)
 		(stroke
@@ -16143,7 +16165,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 228.6) (xy 307.34 226.06)
+			(xy 308.61 233.68) (xy 308.61 231.14)
 		)
 		(stroke
 			(width 0)
@@ -16173,16 +16195,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 246.38) (xy 91.44 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a13c97ef-348a-4007-baad-cf16c6ac14c8")
-	)
-	(wire
-		(pts
 			(xy 147.32 73.66) (xy 154.94 73.66)
 		)
 		(stroke
@@ -16193,7 +16205,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 256.54) (xy 55.88 259.08)
+			(xy 57.15 254) (xy 57.15 256.54)
 		)
 		(stroke
 			(width 0)
@@ -16433,7 +16445,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 246.38) (xy 45.72 248.92)
+			(xy 46.99 243.84) (xy 46.99 246.38)
 		)
 		(stroke
 			(width 0)
@@ -16533,7 +16545,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 248.92) (xy 45.72 248.92)
+			(xy 57.15 246.38) (xy 46.99 246.38)
 		)
 		(stroke
 			(width 0)
@@ -17003,7 +17015,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 226.06) (xy 317.5 228.6)
+			(xy 318.77 231.14) (xy 318.77 233.68)
 		)
 		(stroke
 			(width 0)
@@ -17943,7 +17955,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 248.92) (xy 55.88 251.46)
+			(xy 57.15 246.38) (xy 57.15 248.92)
 		)
 		(stroke
 			(width 0)
@@ -22080,7 +22092,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -22149,83 +22161,6 @@
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
 					(reference "TP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 76.2 246.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26d47ac0-dfb3-401a-8f45-cc6c8bdc1a65")
-		(property "Reference" "#PWR021"
-			(at 76.2 250.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 72.136 245.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 76.2 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b98322f-58ef-497e-9489-9af25c2415f6")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -22470,7 +22405,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -23467,7 +23402,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 307.34 215.9 0)
+		(at 308.61 220.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23477,7 +23412,7 @@
 		(dnp no)
 		(uuid "34c8b34b-6d8d-453f-b694-2c639f40eac3")
 		(property "Reference" "#PWR096"
-			(at 307.34 219.71 0)
+			(at 308.61 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23488,7 +23423,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 307.34 210.82 0)
+			(at 308.61 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23498,7 +23433,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 307.34 215.9 0)
+			(at 308.61 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23509,7 +23444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 307.34 215.9 0)
+			(at 308.61 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23520,7 +23455,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 307.34 215.9 0)
+			(at 308.61 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26590,7 +26525,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 261.62 0)
+		(at 46.99 259.08 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -26601,7 +26536,7 @@
 		(dnp no)
 		(uuid "5fe18e8e-542b-4c1f-b86d-85a384376e71")
 		(property "Reference" "#PWR07"
-			(at 45.72 267.97 0)
+			(at 46.99 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26612,7 +26547,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 266.7 0)
+			(at 46.99 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26622,7 +26557,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 261.62 0)
+			(at 46.99 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26633,7 +26568,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 261.62 0)
+			(at 46.99 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26644,7 +26579,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 261.62 0)
+			(at 46.99 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26751,7 +26686,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -27176,7 +27111,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -30496,7 +30431,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -31373,7 +31308,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:CL21B106KPQNNNE")
-		(at 307.34 223.52 0)
+		(at 308.61 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31384,7 +31319,7 @@
 		(fields_autoplaced yes)
 		(uuid "98f7a693-bb58-493e-bb39-9e95b81d1dd7")
 		(property "Reference" "C51"
-			(at 309.88 222.8912 0)
+			(at 311.15 227.9712 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31395,7 +31330,7 @@
 			)
 		)
 		(property "Value" "10uF 10V"
-			(at 309.88 224.7963 0)
+			(at 311.15 229.8763 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31406,7 +31341,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 307.34 233.68 0)
+			(at 308.61 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31417,7 +31352,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21B106KPQNNNE_10uF-106-10-10V_C32635.html"
-			(at 307.34 236.22 0)
+			(at 308.61 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31428,7 +31363,7 @@
 			)
 		)
 		(property "Description" "10uF (106) ±10% 10V"
-			(at 307.34 246.38 0)
+			(at 308.61 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31439,7 +31374,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 307.34 238.76 0)
+			(at 308.61 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31450,7 +31385,7 @@
 			)
 		)
 		(property "MPN" "CL21B106KPQNNNE"
-			(at 307.34 241.3 0)
+			(at 308.61 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31461,7 +31396,7 @@
 			)
 		)
 		(property "LCSC Part" "C32635"
-			(at 307.34 243.84 0)
+			(at 308.61 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31682,7 +31617,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -32136,83 +32071,6 @@
 			(project "Halcyon"
 				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
 					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 332.74 223.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a27c2a9d-c4e8-44a5-9738-1aa2ea3e29cb")
-		(property "Reference" "#PWR0100"
-			(at 332.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 328.676 222.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 332.74 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 332.74 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 332.74 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "46370fcf-6b6a-42f3-9772-669796a946bb")
-		)
-		(instances
-			(project "Halcyon"
-				(path "/f3134b07-4303-4556-aa56-71ba6c86bad5"
-					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -35471,7 +35329,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:CL05A105KA5NQNC")
-		(at 45.72 254 0)
+		(at 46.99 251.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35482,7 +35340,7 @@
 		(fields_autoplaced yes)
 		(uuid "cf538e84-56f9-4ef4-b25f-71946a78276b")
 		(property "Reference" "C2"
-			(at 48.26 253.3712 0)
+			(at 49.53 250.8312 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35493,7 +35351,7 @@
 			)
 		)
 		(property "Value" "1uF 25V"
-			(at 48.26 255.2763 0)
+			(at 49.53 252.7363 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35504,7 +35362,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 45.72 264.16 0)
+			(at 46.99 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35515,7 +35373,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
-			(at 45.72 266.7 0)
+			(at 46.99 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35526,7 +35384,7 @@
 			)
 		)
 		(property "Description" "1uF (105) ±10% 25V"
-			(at 45.72 276.86 0)
+			(at 46.99 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35537,7 +35395,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 45.72 269.24 0)
+			(at 46.99 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35548,7 +35406,7 @@
 			)
 		)
 		(property "MPN" "CL05A105KA5NQNC"
-			(at 45.72 271.78 0)
+			(at 46.99 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35559,7 +35417,7 @@
 			)
 		)
 		(property "LCSC Part" "C52923"
-			(at 45.72 274.32 0)
+			(at 46.99 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35664,7 +35522,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 307.34 231.14 0)
+		(at 308.61 236.22 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -35675,7 +35533,7 @@
 		(dnp no)
 		(uuid "d283e81d-c6a7-4d93-927d-4769da6b6d4c")
 		(property "Reference" "#PWR097"
-			(at 307.34 237.49 0)
+			(at 308.61 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35686,7 +35544,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 307.34 236.22 0)
+			(at 308.61 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35696,7 +35554,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 307.34 231.14 0)
+			(at 308.61 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35707,7 +35565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 307.34 231.14 0)
+			(at 308.61 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35718,7 +35576,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 307.34 231.14 0)
+			(at 308.61 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35819,7 +35677,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 45.72 246.38 0)
+		(at 46.99 243.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35830,7 +35688,7 @@
 		(fields_autoplaced yes)
 		(uuid "d3da647a-37f2-4693-85b3-85e8c7f0412a")
 		(property "Reference" "#PWR06"
-			(at 45.72 250.19 0)
+			(at 46.99 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35841,7 +35699,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 45.72 241.3 0)
+			(at 46.99 238.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35851,7 +35709,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 246.38 0)
+			(at 46.99 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35862,7 +35720,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 246.38 0)
+			(at 46.99 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35873,7 +35731,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 45.72 246.38 0)
+			(at 46.99 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35897,7 +35755,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:CL05A105KA5NQNC")
-		(at 55.88 254 0)
+		(at 57.15 251.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35908,7 +35766,7 @@
 		(fields_autoplaced yes)
 		(uuid "d3ed036e-ab2a-4b28-9a9f-6ce44e37bd10")
 		(property "Reference" "C4"
-			(at 58.42 253.3712 0)
+			(at 59.69 250.8312 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35919,7 +35777,7 @@
 			)
 		)
 		(property "Value" "1uF 25V"
-			(at 58.42 255.2763 0)
+			(at 59.69 252.7363 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35930,7 +35788,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 55.88 264.16 0)
+			(at 57.15 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35941,7 +35799,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
-			(at 55.88 266.7 0)
+			(at 57.15 264.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35952,7 +35810,7 @@
 			)
 		)
 		(property "Description" "1uF (105) ±10% 25V"
-			(at 55.88 276.86 0)
+			(at 57.15 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35963,7 +35821,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 55.88 269.24 0)
+			(at 57.15 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35974,7 +35832,7 @@
 			)
 		)
 		(property "MPN" "CL05A105KA5NQNC"
-			(at 55.88 271.78 0)
+			(at 57.15 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35985,7 +35843,7 @@
 			)
 		)
 		(property "LCSC Part" "C52923"
-			(at 55.88 274.32 0)
+			(at 57.15 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36733,7 +36591,7 @@
 	)
 	(symbol
 		(lib_id "Halcyon:CL05A104KA5NNNC")
-		(at 317.5 223.52 0)
+		(at 318.77 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36744,7 +36602,7 @@
 		(fields_autoplaced yes)
 		(uuid "df72f546-47f1-4ffa-ba07-16c176e07726")
 		(property "Reference" "C53"
-			(at 320.04 222.8912 0)
+			(at 321.31 227.9712 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36755,7 +36613,7 @@
 			)
 		)
 		(property "Value" "0.1uF 25V"
-			(at 320.04 224.7963 0)
+			(at 321.31 229.8763 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36766,7 +36624,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 317.5 236.22 0)
+			(at 318.77 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36777,7 +36635,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A104KA5NNNC_100nF-104-10-25V_C100072.html"
-			(at 317.5 238.76 0)
+			(at 318.77 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36788,7 +36646,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 317.5 246.38 0)
+			(at 318.77 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36799,7 +36657,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 317.5 241.3 0)
+			(at 318.77 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36810,7 +36668,7 @@
 			)
 		)
 		(property "MPN" "CL05A104KA5NNNC"
-			(at 317.5 243.84 0)
+			(at 318.77 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36821,7 +36679,7 @@
 			)
 		)
 		(property "LCSC Part" "C100072"
-			(at 317.5 241.3 0)
+			(at 318.77 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37923,7 +37781,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -40218,7 +40076,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
