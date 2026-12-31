@@ -98,6 +98,10 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
+!hardware/bom/*.csv
+
+# Gerber files
+hardware/gerbers
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
