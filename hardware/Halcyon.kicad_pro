@@ -541,9 +541,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "Halcyon-pcb-layers.pdf",
+      "plot": "./gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "Halcyon.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
